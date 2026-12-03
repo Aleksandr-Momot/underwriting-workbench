@@ -1,0 +1,68 @@
+<section class="card" aria-labelledby="comm-title">
+  <header><h2 id="comm-title">Communication</h2></header>
+
+  @if (error()) {
+    <app-state-message kind="error" message="Could not load messages." (retry)="reload()" />
+  } @else if (initialLoading()) {
+    <app-skeleton [count]="3" [height]="64" />
+  } @else if (threads().length === 0) {
+    <app-state-message message="No messages yet. Start the conversation below." />
+  } @else {
+    <ul class="threads" aria-live="polite">
+      @for (thread of threads(); track thread.message.id) {
+        <li>
+          <article class="msg">
+            <header class="meta"><strong>{{ thread.message.author }}</strong><time class="muted" [attr.datetime]="thread.message.sentAt">{{ thread.message.sentAt | date: 'MMM d, h:mm a' }}</time></header>
+            <p>{{ thread.message.body }}</p>
+            @if (thread.message.attachments.length) {
+              <ul class="files">
+                @for (file of thread.message.attachments; track file) { <li><mat-icon aria-hidden="true">attach_file</mat-icon>{{ file }}</li> }
+              </ul>
+            }
+            <button type="button" class="reply-btn" (click)="startReply(thread.message)" [attr.aria-label]="'Reply to ' + thread.message.author">Reply</button>
+          </article>
+          @for (reply of thread.replies; track reply.id) {
+            <article class="msg reply">
+              <header class="meta"><strong>{{ reply.author }}</strong><time class="muted" [attr.datetime]="reply.sentAt">{{ reply.sentAt | date: 'MMM d, h:mm a' }}</time></header>
+              <p>{{ reply.body }}</p>
+              @if (reply.attachments.length) {
+                <ul class="files">
+                  @for (file of reply.attachments; track file) { <li><mat-icon aria-hidden="true">attach_file</mat-icon>{{ file }}</li> }
+                </ul>
+              }
+            </article>
+          }
+        </li>
+      }
+    </ul>
+  }
+
+  <form [formGroup]="form" (ngSubmit)="send()" class="composer" novalidate>
+    @if (replyTo(); as target) {
+      <p class="replying">Replying to <strong>{{ target.author }}</strong>
+        <button type="button" class="reply-btn" (click)="replyTo.set(null)">Cancel</button></p>
+    }
+    <mat-form-field subscriptSizing="dynamic">
+      <mat-label>Write a message</mat-label>
+      <textarea matInput id="message-body" formControlName="body" rows="3" maxlength="500"></textarea>
+      @if (form.controls.body.hasError('required') && form.controls.body.touched) { <mat-error>Message cannot be empty.</mat-error> }
+    </mat-form-field>
+
+    @if (attachments().length) {
+      <ul class="files">
+        @for (file of attachments(); track file) {
+          <li><mat-icon aria-hidden="true">attach_file</mat-icon>{{ file }}
+            <button type="button" class="reply-btn" (click)="removeAttachment(file)" [attr.aria-label]="'Remove ' + file">Remove</button></li>
+        }
+      </ul>
+    }
+
+    <div class="composer-actions">
+      <label class="attach">
+        <mat-icon aria-hidden="true">attach_file</mat-icon>Attach files
+        <input type="file" multiple class="sr-only" (change)="onFiles($event)" />
+      </label>
+      <button mat-flat-button type="submit" [disabled]="sending()">{{ sending() ? 'Sending…' : 'Send' }}</button>
+    </div>
+  </form>
+</section>

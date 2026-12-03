@@ -1,0 +1,63 @@
+<section class="card" aria-labelledby="pol-title" id="policies">
+  <header>
+    <h2 id="pol-title">Policies</h2>
+    <button mat-flat-button type="button" (click)="openForm()">
+      <mat-icon aria-hidden="true">add</mat-icon>Add policy
+    </button>
+  </header>
+
+  <div class="filters" role="group" aria-label="Filter policies by status">
+    @for (f of filters; track f) {
+      <button type="button" class="pill-btn" [attr.aria-pressed]="store.statusFilter() === f" [class.on]="store.statusFilter() === f"
+              (click)="store.statusFilter.set(f)">{{ f || 'All' }}</button>
+    }
+  </div>
+
+  @if (store.error()) {
+    <app-state-message kind="error" message="Could not load policies." (retry)="store.reload()" />
+  } @else if (store.initialLoading()) {
+    <app-skeleton [count]="4" />
+  } @else if (store.visiblePolicies().length === 0) {
+    <app-state-message message="No policies found for this filter." />
+  } @else {
+    <div class="table-scroll" [attr.aria-busy]="store.loading()">
+      <table class="data-table sticky">
+        <caption class="sr-only">Policies for this account</caption>
+        <thead>
+          <tr>
+            @for (col of columns; track col.field) {
+              <th scope="col" [attr.aria-sort]="ariaSort(col.field)">
+                <button type="button" class="sort" (click)="store.sortBy(col.field)">
+                  {{ col.label }}<mat-icon aria-hidden="true">{{ sortIcon(col.field) }}</mat-icon>
+                </button>
+              </th>
+            }
+            <th scope="col"><span class="sr-only">Actions</span></th>
+          </tr>
+        </thead>
+        <!-- eslint-disable-next-line @angular-eslint/template/interactive-supports-focus -->
+        <tbody (keydown)="onRowKey($event)">
+          @for (policy of store.visiblePolicies(); track policy.id) {
+            <tr tabindex="0" [class.saving]="isPending(policy)">
+              <td>{{ policy.policyNo }}</td>
+              <td>{{ policy.lob }}</td>
+              <td class="num">{{ policy.premium | currency: 'USD' : 'symbol' : '1.0-0' }}</td>
+              <td><app-status-chip [label]="policy.status" /></td>
+              <td>{{ policy.effective | date: 'MMM d, y' }}</td>
+              <td>{{ policy.expiration | date: 'MMM d, y' }}</td>
+              <td class="actions">
+                @if (isPending(policy)) {
+                  <span class="muted">Saving…</span>
+                } @else {
+                  <button mat-icon-button type="button" [attr.aria-label]="'Edit policy ' + policy.policyNo" (click)="openForm(policy)">
+                    <mat-icon aria-hidden="true">edit</mat-icon>
+                  </button>
+                }
+              </td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  }
+</section>

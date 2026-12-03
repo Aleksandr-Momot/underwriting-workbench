@@ -1,0 +1,12 @@
+:host { display: block; }
+.filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+.sort {
+  display: inline-flex; align-items: center; gap: 4px; background: none; border: 0; padding: 0; color: inherit; font: inherit; cursor: pointer;
+  mat-icon { font-size: 16px; width: 16px; height: 16px; opacity: .6; }
+}
+th[aria-sort='ascending'] mat-icon, th[aria-sort='descending'] mat-icon { opacity: 1; color: var(--uw-blue); }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+th:nth-child(3) { text-align: right; }
+.actions { text-align: right; }
+tr.saving { opacity: .6; }
+tbody tr:focus, tbody tr:focus-within { background: rgba(59, 130, 246, 0.1); box-shadow: inset 3px 0 0 var(--uw-blue); }

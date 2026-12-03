@@ -1,0 +1,15 @@
+:host { display: block; }
+.threads { list-style: none; margin: 0 0 16px; padding: 0; display: grid; gap: 14px; max-height: 340px; overflow: auto; }
+.msg { background: #0c0f17; border: 1px solid var(--uw-border); border-radius: 14px; padding: 12px 14px; }
+.msg.reply { margin: 8px 0 0 24px; background: #151a29; }
+.meta { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; margin-bottom: 4px; }
+p { margin: 0 0 6px; font-size: 14px; }
+.files { list-style: none; margin: 4px 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; font-size: 12px;
+  li { display: inline-flex; align-items: center; gap: 4px; background: #262c40; border-radius: 999px; padding: 2px 10px; }
+  mat-icon { font-size: 14px; width: 14px; height: 14px; } }
+.reply-btn { background: none; border: 0; color: #7fb0ff; cursor: pointer; font: inherit; font-size: 12px; padding: 0 4px; &:hover { text-decoration: underline; } }
+.composer { display: grid; gap: 8px; }
+.composer-actions { display: flex; justify-content: space-between; align-items: center; }
+.attach { display: inline-flex; align-items: center; gap: 4px; cursor: pointer; color: #7fb0ff; font-size: 14px;
+  &:focus-within { outline: 2px solid var(--uw-blue); outline-offset: 2px; border-radius: 6px; } }
+.replying { font-size: 13px; color: var(--uw-muted); }

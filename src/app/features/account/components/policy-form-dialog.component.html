@@ -1,0 +1,66 @@
+<h2 mat-dialog-title>{{ isEdit ? 'Edit policy' : 'Add policy' }}</h2>
+
+<form [formGroup]="form" (ngSubmit)="submit()" novalidate>
+  <mat-dialog-content>
+    <div class="grid">
+      <mat-form-field class="full">
+        <mat-label>Policy number</mat-label>
+        <input matInput formControlName="policyNo" placeholder="POL-001-004" autocomplete="off" required />
+        @if (form.controls.policyNo.pending) { <mat-spinner matSuffix diameter="18" aria-label="Checking policy number" /> }
+        <mat-hint>Format POL-###-###</mat-hint>
+        @if (form.controls.policyNo.hasError('required')) { <mat-error>Policy number is required.</mat-error> }
+        @else if (form.controls.policyNo.hasError('pattern')) { <mat-error>Use the format POL-123-456.</mat-error> }
+        @else if (form.controls.policyNo.hasError('notUnique')) { <mat-error>This policy number is already in use.</mat-error> }
+      </mat-form-field>
+
+      <mat-form-field>
+        <mat-label>Line of business</mat-label>
+        <select matNativeControl formControlName="lob" required>
+          @for (lob of lobs; track lob) { <option [value]="lob">{{ lob }}</option> }
+        </select>
+      </mat-form-field>
+
+      <mat-form-field>
+        <mat-label>Status</mat-label>
+        <select matNativeControl formControlName="status" required>
+          @for (s of statuses; track s) { <option [value]="s">{{ s }}</option> }
+        </select>
+      </mat-form-field>
+
+      <mat-form-field class="full">
+        <mat-label>Premium (USD)</mat-label>
+        <input matInput type="number" formControlName="premium" min="1" required />
+        @if (form.controls.premium.hasError('required')) { <mat-error>Premium is required.</mat-error> }
+        @else if (form.controls.premium.hasError('min')) { <mat-error>Premium must be greater than 0.</mat-error> }
+        @else if (form.controls.premium.hasError('max')) { <mat-error>Premium is too large.</mat-error> }
+      </mat-form-field>
+
+      <mat-form-field>
+        <mat-label>Effective date</mat-label>
+        <input matInput type="date" formControlName="effective" required />
+        @if (form.controls.effective.hasError('required')) { <mat-error>Required.</mat-error> }
+      </mat-form-field>
+
+      <mat-form-field>
+        <mat-label>Expiration date</mat-label>
+        <input matInput type="date" formControlName="expiration" required />
+        @if (form.controls.expiration.hasError('required')) { <mat-error>Required.</mat-error> }
+      </mat-form-field>
+    </div>
+
+    @if (form.hasError('dateRange') && (form.controls.expiration.touched || form.controls.effective.touched)) {
+      <p class="form-error" role="alert">Expiration must be after the effective date.</p>
+    }
+    @if (submitError(); as message) {
+      <p class="form-error" role="alert">{{ message }}</p>
+    }
+  </mat-dialog-content>
+
+  <mat-dialog-actions align="end">
+    <button mat-button type="button" mat-dialog-close [disabled]="saving()">Cancel</button>
+    <button mat-flat-button type="submit" [disabled]="form.invalid || form.pending || saving()">
+      @if (saving()) { <mat-spinner diameter="18" class="btn-spinner" aria-hidden="true" /> }
+      {{ saving() ? 'Saving…' : isEdit ? 'Save changes' : 'Add policy' }}
+    </button>
+  </mat-dialog-actions>
+</form>

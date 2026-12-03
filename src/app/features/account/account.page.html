@@ -1,0 +1,98 @@
+@let account = store.account();
+
+<div class="page">
+  <section class="card header" aria-labelledby="acc-name">
+    <div class="title">
+      <a routerLink="/dashboard" class="back"><mat-icon aria-hidden="true">arrow_back</mat-icon>Dashboard</a>
+      <h1 id="acc-name">{{ account.name }}</h1>
+      <app-status-chip [label]="account.status" />
+    </div>
+    <dl class="info">
+      <div><dt>Segment</dt><dd>{{ account.segment }}</dd></div>
+      <div><dt>Owner</dt><dd>{{ account.owner }}</dd></div>
+      <div><dt>Region</dt><dd>{{ account.region }}</dd></div>
+      <div><dt>Broker</dt><dd>{{ account.broker }}</dd></div>
+      <div><dt>Contact</dt><dd><a [href]="'mailto:' + account.email">{{ account.email }}</a></dd></div>
+      <div><dt>Last contact</dt><dd>{{ account.lastContact | date: 'MMM d, y' }}</dd></div>
+      <div><dt>Triage</dt><dd><app-status-chip [label]="account.triage" /></dd></div>
+    </dl>
+  </section>
+
+  <div class="grid">
+    <section class="card" aria-labelledby="perf-title">
+      <header><h2 id="perf-title">Performance Metrics</h2></header>
+      @if (store.performance.error()) {
+        <app-state-message kind="error" message="Could not load performance data." (retry)="store.performance.reload()" />
+      } @else if (!store.performance.data()) {
+        <app-skeleton [count]="4" [height]="48" />
+      } @else {
+        @let summary = store.performanceSummary();
+        <div class="kpis">
+          <div class="kpi"><span class="muted">6-month premium</span><strong>{{ summary.totalPremium | currency: 'USD' : 'symbol' : '1.0-0' }}</strong></div>
+          <div class="kpi"><span class="muted">Avg. loss ratio</span><strong>{{ summary.avgLossRatio }}%</strong></div>
+          <div class="kpi">
+            <span class="muted">MoM premium</span>
+            <strong [class.up]="(summary.trendPct ?? 0) >= 0" [class.down]="(summary.trendPct ?? 0) < 0">
+              {{ summary.trendPct === null ? '—' : (summary.trendPct > 0 ? '+' : '') + summary.trendPct + '%' }}
+            </strong>
+          </div>
+          <div class="kpi"><span class="muted">Health score</span><strong>{{ account.healthScore }}</strong></div>
+        </div>
+        <app-performance-chart [data]="store.performance.data()!" />
+      }
+    </section>
+
+    <section class="card" aria-labelledby="pol-sum-title">
+      <header><h2 id="pol-sum-title">Policies</h2></header>
+      @if (policies.initialLoading()) {
+        <app-skeleton [count]="3" [height]="48" />
+      } @else {
+        <div class="kpis">
+          <div class="kpi"><span class="muted">Total policies</span><strong>{{ policies.policies().length }}</strong></div>
+          <div class="kpi"><span class="muted">Active premium</span><strong>{{ policies.activePremium() | currency: 'USD' : 'symbol' : '1.0-0' }}</strong></div>
+        </div>
+        <ul class="status-counts">
+          @for (entry of policies.countsByStatus() | keyvalue; track entry.key) {
+            <li><app-status-chip [label]="entry.key" /><span>{{ entry.value }}</span></li>
+          }
+        </ul>
+      }
+    </section>
+
+    <section class="card" aria-labelledby="comp-title">
+      <header><h2 id="comp-title">Account Status &amp; Compliance</h2><span class="muted">{{ store.complianceScore() }}% complete</span></header>
+      @if (store.compliance.error()) {
+        <app-state-message kind="error" message="Could not load compliance data." (retry)="store.compliance.reload()" />
+      } @else if (!store.compliance.data()) {
+        <app-skeleton [count]="4" [height]="32" />
+      } @else {
+        <ul class="checks">
+          @for (item of store.compliance.data(); track item.id) {
+            <li><span>{{ item.item }}</span><app-status-chip [label]="item.status" /></li>
+          }
+        </ul>
+      }
+    </section>
+
+    <section class="card" aria-labelledby="win-title">
+      <header><h2 id="win-title">Winnability</h2></header>
+      @if (store.winnability.error()) {
+        <app-state-message kind="error" message="Could not load winnability." (retry)="store.winnability.reload()" />
+      } @else if (!store.winnability.data()) {
+        <app-skeleton [count]="4" [height]="32" />
+      } @else {
+        <app-winnability-chart [data]="store.winnability.data()!" />
+      }
+      @if (store.recommendations.data(); as recs) {
+        <h3>Recommendations</h3>
+        <ul class="recs">
+          @for (rec of recs; track rec.id) { <li><mat-icon aria-hidden="true">lightbulb</mat-icon>{{ rec.text }}</li> }
+        </ul>
+      }
+    </section>
+
+    <app-communication class="wide" [accountId]="account.id" />
+  </div>
+
+  <app-policies-table [accountId]="account.id" />
+</div>
