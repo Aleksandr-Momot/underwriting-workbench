@@ -1,0 +1,32 @@
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <nav aria-label="Primary" class="nav">
+      @for (item of navItems; track item.label) {
+        @if (item.link) {
+          <a class="pill" [routerLink]="item.link" routerLinkActive="active" #rla="routerLinkActive"
+             [attr.aria-current]="rla.isActive ? 'page' : null">
+            <mat-icon aria-hidden="true">{{ item.icon }}</mat-icon>{{ item.label }}
+          </a>
+        } @else {
+          <span class="pill disabled" aria-disabled="true" title="Not part of this assignment">
+            <mat-icon aria-hidden="true">{{ item.icon }}</mat-icon>{{ item.label }}
+          </span>
+        }
+      }
+    </nav>
+
+    <div class="tools">
+      <mat-button-toggle-group aria-label="Mock role" [value]="roles.role()" (change)="setRole($event.value)" hideSingleSelectionIndicator>
+        <mat-button-toggle value="underwriter">Underwriter</mat-button-toggle>
+        <mat-button-toggle value="viewer">Viewer</mat-button-toggle>
+      </mat-button-toggle-group>
+      <div class="avatar" aria-label="Signed in as Olivia Carter" role="img">OC</div>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <router-outlet />
+</main>
