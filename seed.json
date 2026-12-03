@@ -1,0 +1,4954 @@
+{
+  "accounts": [
+    {
+      "id": 1,
+      "name": "Acme Logistics",
+      "status": "Active",
+      "segment": "Enterprise",
+      "owner": "Emma Davis",
+      "triage": "High",
+      "region": "EMEA",
+      "premium": 102000,
+      "healthScore": 63,
+      "lastContact": "2026-09-25",
+      "email": "contact@acmelogistics.com",
+      "broker": "Gallagher",
+      "winnability": 86
+    },
+    {
+      "id": 2,
+      "name": "Birchwood Foods",
+      "status": "At Risk",
+      "segment": "Mid-Market",
+      "owner": "Ava Martinez",
+      "triage": "Medium",
+      "region": "North America",
+      "premium": 202000,
+      "healthScore": 95,
+      "lastContact": "2026-11-25",
+      "email": "contact@birchwoodfoods.com",
+      "broker": "WTW",
+      "winnability": 41
+    },
+    {
+      "id": 3,
+      "name": "Cobalt Manufacturing",
+      "status": "At Risk",
+      "segment": "Enterprise",
+      "owner": "Ava Martinez",
+      "triage": "Low",
+      "region": "North America",
+      "premium": 802000,
+      "healthScore": 64,
+      "lastContact": "2026-09-01",
+      "email": "contact@cobaltmanufacturing.com",
+      "broker": "WTW",
+      "winnability": 84
+    },
+    {
+      "id": 4,
+      "name": "Delta Freight",
+      "status": "Lapsed",
+      "segment": "Small Business",
+      "owner": "Noah Wilson",
+      "triage": "Medium",
+      "region": "EMEA",
+      "premium": 686000,
+      "healthScore": 80,
+      "lastContact": "2026-11-28",
+      "email": "contact@deltafreight.com",
+      "broker": "Aon",
+      "winnability": 36
+    },
+    {
+      "id": 5,
+      "name": "Evergreen Health",
+      "status": "Active",
+      "segment": "Mid-Market",
+      "owner": "Olivia Carter",
+      "triage": "Low",
+      "region": "EMEA",
+      "premium": 780000,
+      "healthScore": 59,
+      "lastContact": "2026-09-08",
+      "email": "contact@evergreenhealth.com",
+      "broker": "Marsh",
+      "winnability": 48
+    },
+    {
+      "id": 6,
+      "name": "Fulton Construction",
+      "status": "At Risk",
+      "segment": "Small Business",
+      "owner": "Ava Martinez",
+      "triage": "High",
+      "region": "APAC",
+      "premium": 587000,
+      "healthScore": 56,
+      "lastContact": "2026-09-04",
+      "email": "contact@fultonconstruction.com",
+      "broker": "Gallagher",
+      "winnability": 36
+    },
+    {
+      "id": 7,
+      "name": "Granite Energy",
+      "status": "Pending",
+      "segment": "Small Business",
+      "owner": "Emma Davis",
+      "triage": "Low",
+      "region": "North America",
+      "premium": 183000,
+      "healthScore": 67,
+      "lastContact": "2026-09-07",
+      "email": "contact@graniteenergy.com",
+      "broker": "WTW",
+      "winnability": 76
+    },
+    {
+      "id": 8,
+      "name": "Harbor Marine",
+      "status": "Lapsed",
+      "segment": "Mid-Market",
+      "owner": "Liam Johnson",
+      "triage": "High",
+      "region": "APAC",
+      "premium": 848000,
+      "healthScore": 87,
+      "lastContact": "2026-11-24",
+      "email": "contact@harbormarine.com",
+      "broker": "Aon",
+      "winnability": 40
+    },
+    {
+      "id": 9,
+      "name": "Ironclad Security",
+      "status": "Active",
+      "segment": "Mid-Market",
+      "owner": "Noah Wilson",
+      "triage": "Low",
+      "region": "EMEA",
+      "premium": 730000,
+      "healthScore": 62,
+      "lastContact": "2026-09-03",
+      "email": "contact@ironcladsecurity.com",
+      "broker": "Gallagher",
+      "winnability": 94
+    },
+    {
+      "id": 10,
+      "name": "Juniper Retail",
+      "status": "Pending",
+      "segment": "Enterprise",
+      "owner": "Liam Johnson",
+      "triage": "High",
+      "region": "EMEA",
+      "premium": 812000,
+      "healthScore": 93,
+      "lastContact": "2026-09-09",
+      "email": "contact@juniperretail.com",
+      "broker": "WTW",
+      "winnability": 47
+    },
+    {
+      "id": 11,
+      "name": "Keystone Metals",
+      "status": "At Risk",
+      "segment": "Enterprise",
+      "owner": "Noah Wilson",
+      "triage": "Medium",
+      "region": "EMEA",
+      "premium": 301000,
+      "healthScore": 72,
+      "lastContact": "2026-11-16",
+      "email": "contact@keystonemetals.com",
+      "broker": "WTW",
+      "winnability": 45
+    },
+    {
+      "id": 12,
+      "name": "Lumen Software",
+      "status": "Lapsed",
+      "segment": "Mid-Market",
+      "owner": "Emma Davis",
+      "triage": "Low",
+      "region": "North America",
+      "premium": 882000,
+      "healthScore": 95,
+      "lastContact": "2026-10-26",
+      "email": "contact@lumensoftware.com",
+      "broker": "Marsh",
+      "winnability": 46
+    },
+    {
+      "id": 13,
+      "name": "Meridian Hotels",
+      "status": "At Risk",
+      "segment": "Mid-Market",
+      "owner": "Ava Martinez",
+      "triage": "Low",
+      "region": "APAC",
+      "premium": 790000,
+      "healthScore": 54,
+      "lastContact": "2026-10-20",
+      "email": "contact@meridianhotels.com",
+      "broker": "Marsh",
+      "winnability": 52
+    },
+    {
+      "id": 14,
+      "name": "Northwind Traders",
+      "status": "At Risk",
+      "segment": "Small Business",
+      "owner": "Ava Martinez",
+      "triage": "High",
+      "region": "EMEA",
+      "premium": 344000,
+      "healthScore": 76,
+      "lastContact": "2026-11-14",
+      "email": "contact@northwindtraders.com",
+      "broker": "Aon",
+      "winnability": 77
+    },
+    {
+      "id": 15,
+      "name": "Orion Aerospace",
+      "status": "At Risk",
+      "segment": "Enterprise",
+      "owner": "Ava Martinez",
+      "triage": "Low",
+      "region": "APAC",
+      "premium": 723000,
+      "healthScore": 69,
+      "lastContact": "2026-11-28",
+      "email": "contact@orionaerospace.com",
+      "broker": "WTW",
+      "winnability": 81
+    },
+    {
+      "id": 16,
+      "name": "Pioneer Agriculture",
+      "status": "Lapsed",
+      "segment": "Enterprise",
+      "owner": "Emma Davis",
+      "triage": "Medium",
+      "region": "North America",
+      "premium": 730000,
+      "healthScore": 36,
+      "lastContact": "2026-11-13",
+      "email": "contact@pioneeragriculture.com",
+      "broker": "Aon",
+      "winnability": 67
+    },
+    {
+      "id": 17,
+      "name": "Quartz Mining",
+      "status": "At Risk",
+      "segment": "Enterprise",
+      "owner": "Emma Davis",
+      "triage": "Medium",
+      "region": "North America",
+      "premium": 202000,
+      "healthScore": 41,
+      "lastContact": "2026-09-08",
+      "email": "contact@quartzmining.com",
+      "broker": "WTW",
+      "winnability": 58
+    },
+    {
+      "id": 18,
+      "name": "Redwood Timber",
+      "status": "Pending",
+      "segment": "Small Business",
+      "owner": "Emma Davis",
+      "triage": "Medium",
+      "region": "APAC",
+      "premium": 323000,
+      "healthScore": 93,
+      "lastContact": "2026-11-16",
+      "email": "contact@redwoodtimber.com",
+      "broker": "WTW",
+      "winnability": 79
+    },
+    {
+      "id": 19,
+      "name": "Summit Pharma",
+      "status": "At Risk",
+      "segment": "Enterprise",
+      "owner": "Olivia Carter",
+      "triage": "High",
+      "region": "North America",
+      "premium": 378000,
+      "healthScore": 63,
+      "lastContact": "2026-11-19",
+      "email": "contact@summitpharma.com",
+      "broker": "Gallagher",
+      "winnability": 49
+    },
+    {
+      "id": 20,
+      "name": "Titan Automotive",
+      "status": "Lapsed",
+      "segment": "Small Business",
+      "owner": "Emma Davis",
+      "triage": "Medium",
+      "region": "APAC",
+      "premium": 535000,
+      "healthScore": 83,
+      "lastContact": "2026-11-08",
+      "email": "contact@titanautomotive.com",
+      "broker": "Gallagher",
+      "winnability": 93
+    },
+    {
+      "id": 21,
+      "name": "Union Textiles",
+      "status": "Pending",
+      "segment": "Small Business",
+      "owner": "Olivia Carter",
+      "triage": "Medium",
+      "region": "EMEA",
+      "premium": 687000,
+      "healthScore": 35,
+      "lastContact": "2026-10-02",
+      "email": "contact@uniontextiles.com",
+      "broker": "Gallagher",
+      "winnability": 45
+    },
+    {
+      "id": 22,
+      "name": "Vertex Biotech",
+      "status": "At Risk",
+      "segment": "Small Business",
+      "owner": "Noah Wilson",
+      "triage": "Medium",
+      "region": "North America",
+      "premium": 515000,
+      "healthScore": 71,
+      "lastContact": "2026-11-05",
+      "email": "contact@vertexbiotech.com",
+      "broker": "Marsh",
+      "winnability": 83
+    },
+    {
+      "id": 23,
+      "name": "Westside Dental",
+      "status": "Pending",
+      "segment": "Small Business",
+      "owner": "Olivia Carter",
+      "triage": "High",
+      "region": "APAC",
+      "premium": 837000,
+      "healthScore": 90,
+      "lastContact": "2026-11-03",
+      "email": "contact@westsidedental.com",
+      "broker": "WTW",
+      "winnability": 91
+    },
+    {
+      "id": 24,
+      "name": "Zenith Airlines",
+      "status": "Lapsed",
+      "segment": "Mid-Market",
+      "owner": "Emma Davis",
+      "triage": "Low",
+      "region": "APAC",
+      "premium": 739000,
+      "healthScore": 63,
+      "lastContact": "2026-11-07",
+      "email": "contact@zenithairlines.com",
+      "broker": "Aon",
+      "winnability": 69
+    }
+  ],
+  "policies": [
+    {
+      "id": 1,
+      "accountId": 1,
+      "policyNo": "POL-001-001",
+      "lob": "Property",
+      "premium": 240000,
+      "status": "Expired",
+      "effective": "2025-06-01",
+      "expiration": "2026-06-01"
+    },
+    {
+      "id": 2,
+      "accountId": 1,
+      "policyNo": "POL-001-002",
+      "lob": "Property",
+      "premium": 247000,
+      "status": "Cancelled",
+      "effective": "2025-03-01",
+      "expiration": "2026-03-01"
+    },
+    {
+      "id": 3,
+      "accountId": 2,
+      "policyNo": "POL-002-001",
+      "lob": "Property",
+      "premium": 254000,
+      "status": "Pending",
+      "effective": "2025-02-01",
+      "expiration": "2026-02-01"
+    },
+    {
+      "id": 4,
+      "accountId": 2,
+      "policyNo": "POL-002-002",
+      "lob": "Casualty",
+      "premium": 219000,
+      "status": "Pending",
+      "effective": "2025-08-01",
+      "expiration": "2026-08-01"
+    },
+    {
+      "id": 5,
+      "accountId": 2,
+      "policyNo": "POL-002-003",
+      "lob": "Marine",
+      "premium": 24000,
+      "status": "Cancelled",
+      "effective": "2025-12-01",
+      "expiration": "2026-12-01"
+    },
+    {
+      "id": 6,
+      "accountId": 3,
+      "policyNo": "POL-003-001",
+      "lob": "Auto",
+      "premium": 244000,
+      "status": "Pending",
+      "effective": "2025-04-01",
+      "expiration": "2026-04-01"
+    },
+    {
+      "id": 7,
+      "accountId": 3,
+      "policyNo": "POL-003-002",
+      "lob": "Cyber",
+      "premium": 270000,
+      "status": "Active",
+      "effective": "2025-10-01",
+      "expiration": "2026-10-01"
+    },
+    {
+      "id": 8,
+      "accountId": 4,
+      "policyNo": "POL-004-001",
+      "lob": "Casualty",
+      "premium": 85000,
+      "status": "Cancelled",
+      "effective": "2025-09-01",
+      "expiration": "2026-09-01"
+    },
+    {
+      "id": 9,
+      "accountId": 4,
+      "policyNo": "POL-004-002",
+      "lob": "Auto",
+      "premium": 62000,
+      "status": "Active",
+      "effective": "2026-01-01",
+      "expiration": "2027-01-01"
+    },
+    {
+      "id": 10,
+      "accountId": 4,
+      "policyNo": "POL-004-003",
+      "lob": "Casualty",
+      "premium": 295000,
+      "status": "Cancelled",
+      "effective": "2026-03-01",
+      "expiration": "2027-03-01"
+    },
+    {
+      "id": 11,
+      "accountId": 4,
+      "policyNo": "POL-004-004",
+      "lob": "Marine",
+      "premium": 67000,
+      "status": "Active",
+      "effective": "2025-07-01",
+      "expiration": "2026-07-01"
+    },
+    {
+      "id": 12,
+      "accountId": 5,
+      "policyNo": "POL-005-001",
+      "lob": "Casualty",
+      "premium": 121000,
+      "status": "Cancelled",
+      "effective": "2026-12-01",
+      "expiration": "2027-12-01"
+    },
+    {
+      "id": 13,
+      "accountId": 5,
+      "policyNo": "POL-005-002",
+      "lob": "Auto",
+      "premium": 286000,
+      "status": "Expired",
+      "effective": "2026-04-01",
+      "expiration": "2027-04-01"
+    },
+    {
+      "id": 14,
+      "accountId": 5,
+      "policyNo": "POL-005-003",
+      "lob": "Casualty",
+      "premium": 70000,
+      "status": "Cancelled",
+      "effective": "2026-12-01",
+      "expiration": "2027-12-01"
+    },
+    {
+      "id": 15,
+      "accountId": 6,
+      "policyNo": "POL-006-001",
+      "lob": "Marine",
+      "premium": 263000,
+      "status": "Expired",
+      "effective": "2025-01-01",
+      "expiration": "2026-01-01"
+    },
+    {
+      "id": 16,
+      "accountId": 6,
+      "policyNo": "POL-006-002",
+      "lob": "Marine",
+      "premium": 46000,
+      "status": "Active",
+      "effective": "2026-06-01",
+      "expiration": "2027-06-01"
+    },
+    {
+      "id": 17,
+      "accountId": 6,
+      "policyNo": "POL-006-003",
+      "lob": "Casualty",
+      "premium": 74000,
+      "status": "Active",
+      "effective": "2025-07-01",
+      "expiration": "2026-07-01"
+    },
+    {
+      "id": 18,
+      "accountId": 7,
+      "policyNo": "POL-007-001",
+      "lob": "Cyber",
+      "premium": 138000,
+      "status": "Cancelled",
+      "effective": "2026-05-01",
+      "expiration": "2027-05-01"
+    },
+    {
+      "id": 19,
+      "accountId": 7,
+      "policyNo": "POL-007-002",
+      "lob": "Auto",
+      "premium": 85000,
+      "status": "Expired",
+      "effective": "2025-07-01",
+      "expiration": "2026-07-01"
+    },
+    {
+      "id": 20,
+      "accountId": 8,
+      "policyNo": "POL-008-001",
+      "lob": "Cyber",
+      "premium": 87000,
+      "status": "Cancelled",
+      "effective": "2026-03-01",
+      "expiration": "2027-03-01"
+    },
+    {
+      "id": 21,
+      "accountId": 8,
+      "policyNo": "POL-008-002",
+      "lob": "Auto",
+      "premium": 173000,
+      "status": "Cancelled",
+      "effective": "2025-10-01",
+      "expiration": "2026-10-01"
+    },
+    {
+      "id": 22,
+      "accountId": 9,
+      "policyNo": "POL-009-001",
+      "lob": "Cyber",
+      "premium": 75000,
+      "status": "Expired",
+      "effective": "2025-11-01",
+      "expiration": "2026-11-01"
+    },
+    {
+      "id": 23,
+      "accountId": 9,
+      "policyNo": "POL-009-002",
+      "lob": "Casualty",
+      "premium": 46000,
+      "status": "Expired",
+      "effective": "2025-12-01",
+      "expiration": "2026-12-01"
+    },
+    {
+      "id": 24,
+      "accountId": 10,
+      "policyNo": "POL-010-001",
+      "lob": "Marine",
+      "premium": 61000,
+      "status": "Cancelled",
+      "effective": "2026-07-01",
+      "expiration": "2027-07-01"
+    },
+    {
+      "id": 25,
+      "accountId": 10,
+      "policyNo": "POL-010-002",
+      "lob": "Auto",
+      "premium": 257000,
+      "status": "Expired",
+      "effective": "2025-05-01",
+      "expiration": "2026-05-01"
+    },
+    {
+      "id": 26,
+      "accountId": 10,
+      "policyNo": "POL-010-003",
+      "lob": "Property",
+      "premium": 53000,
+      "status": "Active",
+      "effective": "2025-08-01",
+      "expiration": "2026-08-01"
+    },
+    {
+      "id": 27,
+      "accountId": 10,
+      "policyNo": "POL-010-004",
+      "lob": "Marine",
+      "premium": 148000,
+      "status": "Expired",
+      "effective": "2026-03-01",
+      "expiration": "2027-03-01"
+    },
+    {
+      "id": 28,
+      "accountId": 11,
+      "policyNo": "POL-011-001",
+      "lob": "Cyber",
+      "premium": 222000,
+      "status": "Cancelled",
+      "effective": "2025-01-01",
+      "expiration": "2026-01-01"
+    },
+    {
+      "id": 29,
+      "accountId": 11,
+      "policyNo": "POL-011-002",
+      "lob": "Auto",
+      "premium": 93000,
+      "status": "Cancelled",
+      "effective": "2025-05-01",
+      "expiration": "2026-05-01"
+    },
+    {
+      "id": 30,
+      "accountId": 11,
+      "policyNo": "POL-011-003",
+      "lob": "Casualty",
+      "premium": 102000,
+      "status": "Pending",
+      "effective": "2025-12-01",
+      "expiration": "2026-12-01"
+    },
+    {
+      "id": 31,
+      "accountId": 11,
+      "policyNo": "POL-011-004",
+      "lob": "Casualty",
+      "premium": 201000,
+      "status": "Pending",
+      "effective": "2026-10-01",
+      "expiration": "2027-10-01"
+    },
+    {
+      "id": 32,
+      "accountId": 12,
+      "policyNo": "POL-012-001",
+      "lob": "Cyber",
+      "premium": 142000,
+      "status": "Cancelled",
+      "effective": "2025-11-01",
+      "expiration": "2026-11-01"
+    },
+    {
+      "id": 33,
+      "accountId": 12,
+      "policyNo": "POL-012-002",
+      "lob": "Property",
+      "premium": 132000,
+      "status": "Pending",
+      "effective": "2025-11-01",
+      "expiration": "2026-11-01"
+    },
+    {
+      "id": 34,
+      "accountId": 13,
+      "policyNo": "POL-013-001",
+      "lob": "Auto",
+      "premium": 108000,
+      "status": "Expired",
+      "effective": "2026-04-01",
+      "expiration": "2027-04-01"
+    },
+    {
+      "id": 35,
+      "accountId": 13,
+      "policyNo": "POL-013-002",
+      "lob": "Marine",
+      "premium": 47000,
+      "status": "Cancelled",
+      "effective": "2025-01-01",
+      "expiration": "2026-01-01"
+    },
+    {
+      "id": 36,
+      "accountId": 14,
+      "policyNo": "POL-014-001",
+      "lob": "Casualty",
+      "premium": 25000,
+      "status": "Pending",
+      "effective": "2026-05-01",
+      "expiration": "2027-05-01"
+    },
+    {
+      "id": 37,
+      "accountId": 14,
+      "policyNo": "POL-014-002",
+      "lob": "Property",
+      "premium": 30000,
+      "status": "Expired",
+      "effective": "2026-06-01",
+      "expiration": "2027-06-01"
+    },
+    {
+      "id": 38,
+      "accountId": 14,
+      "policyNo": "POL-014-003",
+      "lob": "Property",
+      "premium": 262000,
+      "status": "Active",
+      "effective": "2026-05-01",
+      "expiration": "2027-05-01"
+    },
+    {
+      "id": 39,
+      "accountId": 14,
+      "policyNo": "POL-014-004",
+      "lob": "Auto",
+      "premium": 235000,
+      "status": "Pending",
+      "effective": "2026-09-01",
+      "expiration": "2027-09-01"
+    },
+    {
+      "id": 40,
+      "accountId": 15,
+      "policyNo": "POL-015-001",
+      "lob": "Marine",
+      "premium": 210000,
+      "status": "Pending",
+      "effective": "2025-07-01",
+      "expiration": "2026-07-01"
+    },
+    {
+      "id": 41,
+      "accountId": 15,
+      "policyNo": "POL-015-002",
+      "lob": "Cyber",
+      "premium": 272000,
+      "status": "Cancelled",
+      "effective": "2025-08-01",
+      "expiration": "2026-08-01"
+    },
+    {
+      "id": 42,
+      "accountId": 15,
+      "policyNo": "POL-015-003",
+      "lob": "Cyber",
+      "premium": 259000,
+      "status": "Cancelled",
+      "effective": "2025-02-01",
+      "expiration": "2026-02-01"
+    },
+    {
+      "id": 43,
+      "accountId": 16,
+      "policyNo": "POL-016-001",
+      "lob": "Marine",
+      "premium": 245000,
+      "status": "Cancelled",
+      "effective": "2026-05-01",
+      "expiration": "2027-05-01"
+    },
+    {
+      "id": 44,
+      "accountId": 16,
+      "policyNo": "POL-016-002",
+      "lob": "Cyber",
+      "premium": 213000,
+      "status": "Pending",
+      "effective": "2026-05-01",
+      "expiration": "2027-05-01"
+    },
+    {
+      "id": 45,
+      "accountId": 16,
+      "policyNo": "POL-016-003",
+      "lob": "Auto",
+      "premium": 154000,
+      "status": "Pending",
+      "effective": "2025-03-01",
+      "expiration": "2026-03-01"
+    },
+    {
+      "id": 46,
+      "accountId": 17,
+      "policyNo": "POL-017-001",
+      "lob": "Auto",
+      "premium": 115000,
+      "status": "Expired",
+      "effective": "2025-07-01",
+      "expiration": "2026-07-01"
+    },
+    {
+      "id": 47,
+      "accountId": 17,
+      "policyNo": "POL-017-002",
+      "lob": "Casualty",
+      "premium": 155000,
+      "status": "Active",
+      "effective": "2025-08-01",
+      "expiration": "2026-08-01"
+    },
+    {
+      "id": 48,
+      "accountId": 17,
+      "policyNo": "POL-017-003",
+      "lob": "Auto",
+      "premium": 58000,
+      "status": "Expired",
+      "effective": "2025-08-01",
+      "expiration": "2026-08-01"
+    },
+    {
+      "id": 49,
+      "accountId": 18,
+      "policyNo": "POL-018-001",
+      "lob": "Marine",
+      "premium": 126000,
+      "status": "Cancelled",
+      "effective": "2026-05-01",
+      "expiration": "2027-05-01"
+    },
+    {
+      "id": 50,
+      "accountId": 18,
+      "policyNo": "POL-018-002",
+      "lob": "Cyber",
+      "premium": 275000,
+      "status": "Active",
+      "effective": "2026-03-01",
+      "expiration": "2027-03-01"
+    },
+    {
+      "id": 51,
+      "accountId": 18,
+      "policyNo": "POL-018-003",
+      "lob": "Marine",
+      "premium": 46000,
+      "status": "Expired",
+      "effective": "2026-02-01",
+      "expiration": "2027-02-01"
+    },
+    {
+      "id": 52,
+      "accountId": 18,
+      "policyNo": "POL-018-004",
+      "lob": "Auto",
+      "premium": 78000,
+      "status": "Cancelled",
+      "effective": "2026-03-01",
+      "expiration": "2027-03-01"
+    },
+    {
+      "id": 53,
+      "accountId": 19,
+      "policyNo": "POL-019-001",
+      "lob": "Cyber",
+      "premium": 141000,
+      "status": "Active",
+      "effective": "2025-09-01",
+      "expiration": "2026-09-01"
+    },
+    {
+      "id": 54,
+      "accountId": 19,
+      "policyNo": "POL-019-002",
+      "lob": "Casualty",
+      "premium": 225000,
+      "status": "Cancelled",
+      "effective": "2026-02-01",
+      "expiration": "2027-02-01"
+    },
+    {
+      "id": 55,
+      "accountId": 20,
+      "policyNo": "POL-020-001",
+      "lob": "Cyber",
+      "premium": 188000,
+      "status": "Cancelled",
+      "effective": "2025-11-01",
+      "expiration": "2026-11-01"
+    },
+    {
+      "id": 56,
+      "accountId": 20,
+      "policyNo": "POL-020-002",
+      "lob": "Cyber",
+      "premium": 42000,
+      "status": "Pending",
+      "effective": "2026-06-01",
+      "expiration": "2027-06-01"
+    },
+    {
+      "id": 57,
+      "accountId": 20,
+      "policyNo": "POL-020-003",
+      "lob": "Property",
+      "premium": 236000,
+      "status": "Expired",
+      "effective": "2025-11-01",
+      "expiration": "2026-11-01"
+    },
+    {
+      "id": 58,
+      "accountId": 20,
+      "policyNo": "POL-020-004",
+      "lob": "Auto",
+      "premium": 150000,
+      "status": "Cancelled",
+      "effective": "2025-08-01",
+      "expiration": "2026-08-01"
+    },
+    {
+      "id": 59,
+      "accountId": 21,
+      "policyNo": "POL-021-001",
+      "lob": "Casualty",
+      "premium": 279000,
+      "status": "Cancelled",
+      "effective": "2026-07-01",
+      "expiration": "2027-07-01"
+    },
+    {
+      "id": 60,
+      "accountId": 21,
+      "policyNo": "POL-021-002",
+      "lob": "Marine",
+      "premium": 224000,
+      "status": "Expired",
+      "effective": "2025-11-01",
+      "expiration": "2026-11-01"
+    },
+    {
+      "id": 61,
+      "accountId": 21,
+      "policyNo": "POL-021-003",
+      "lob": "Marine",
+      "premium": 86000,
+      "status": "Active",
+      "effective": "2025-05-01",
+      "expiration": "2026-05-01"
+    },
+    {
+      "id": 62,
+      "accountId": 22,
+      "policyNo": "POL-022-001",
+      "lob": "Marine",
+      "premium": 164000,
+      "status": "Expired",
+      "effective": "2025-04-01",
+      "expiration": "2026-04-01"
+    },
+    {
+      "id": 63,
+      "accountId": 22,
+      "policyNo": "POL-022-002",
+      "lob": "Casualty",
+      "premium": 53000,
+      "status": "Pending",
+      "effective": "2026-02-01",
+      "expiration": "2027-02-01"
+    },
+    {
+      "id": 64,
+      "accountId": 22,
+      "policyNo": "POL-022-003",
+      "lob": "Marine",
+      "premium": 152000,
+      "status": "Expired",
+      "effective": "2026-07-01",
+      "expiration": "2027-07-01"
+    },
+    {
+      "id": 65,
+      "accountId": 22,
+      "policyNo": "POL-022-004",
+      "lob": "Marine",
+      "premium": 107000,
+      "status": "Expired",
+      "effective": "2025-05-01",
+      "expiration": "2026-05-01"
+    },
+    {
+      "id": 66,
+      "accountId": 23,
+      "policyNo": "POL-023-001",
+      "lob": "Cyber",
+      "premium": 269000,
+      "status": "Cancelled",
+      "effective": "2025-08-01",
+      "expiration": "2026-08-01"
+    },
+    {
+      "id": 67,
+      "accountId": 23,
+      "policyNo": "POL-023-002",
+      "lob": "Property",
+      "premium": 59000,
+      "status": "Expired",
+      "effective": "2026-07-01",
+      "expiration": "2027-07-01"
+    },
+    {
+      "id": 68,
+      "accountId": 23,
+      "policyNo": "POL-023-003",
+      "lob": "Property",
+      "premium": 101000,
+      "status": "Active",
+      "effective": "2025-04-01",
+      "expiration": "2026-04-01"
+    },
+    {
+      "id": 69,
+      "accountId": 24,
+      "policyNo": "POL-024-001",
+      "lob": "Auto",
+      "premium": 157000,
+      "status": "Pending",
+      "effective": "2025-03-01",
+      "expiration": "2026-03-01"
+    },
+    {
+      "id": 70,
+      "accountId": 24,
+      "policyNo": "POL-024-002",
+      "lob": "Cyber",
+      "premium": 245000,
+      "status": "Pending",
+      "effective": "2026-12-01",
+      "expiration": "2027-12-01"
+    },
+    {
+      "id": 71,
+      "accountId": 24,
+      "policyNo": "POL-024-003",
+      "lob": "Auto",
+      "premium": 195000,
+      "status": "Pending",
+      "effective": "2026-09-01",
+      "expiration": "2027-09-01"
+    }
+  ],
+  "workQueue": [
+    {
+      "id": 1,
+      "type": "Compliance Review",
+      "priority": "High",
+      "account": "Acme Logistics",
+      "accountId": 1,
+      "due": "2026-12-15",
+      "bucket": "mine"
+    },
+    {
+      "id": 2,
+      "type": "New Quote",
+      "priority": "Medium",
+      "account": "Birchwood Foods",
+      "accountId": 2,
+      "due": "2026-12-05",
+      "bucket": "team"
+    },
+    {
+      "id": 3,
+      "type": "New Quote",
+      "priority": "Low",
+      "account": "Cobalt Manufacturing",
+      "accountId": 3,
+      "due": "2026-12-09",
+      "bucket": "escalated"
+    },
+    {
+      "id": 4,
+      "type": "Compliance Review",
+      "priority": "Low",
+      "account": "Delta Freight",
+      "accountId": 4,
+      "due": "2026-12-08",
+      "bucket": "mine"
+    },
+    {
+      "id": 5,
+      "type": "Endorsement",
+      "priority": "Medium",
+      "account": "Evergreen Health",
+      "accountId": 5,
+      "due": "2026-12-10",
+      "bucket": "team"
+    },
+    {
+      "id": 6,
+      "type": "New Quote",
+      "priority": "Medium",
+      "account": "Fulton Construction",
+      "accountId": 6,
+      "due": "2026-12-26",
+      "bucket": "escalated"
+    },
+    {
+      "id": 7,
+      "type": "Endorsement",
+      "priority": "Low",
+      "account": "Granite Energy",
+      "accountId": 7,
+      "due": "2026-12-20",
+      "bucket": "mine"
+    },
+    {
+      "id": 8,
+      "type": "New Quote",
+      "priority": "Medium",
+      "account": "Harbor Marine",
+      "accountId": 8,
+      "due": "2026-12-05",
+      "bucket": "team"
+    },
+    {
+      "id": 9,
+      "type": "New Quote",
+      "priority": "Low",
+      "account": "Ironclad Security",
+      "accountId": 9,
+      "due": "2026-12-27",
+      "bucket": "escalated"
+    },
+    {
+      "id": 10,
+      "type": "Endorsement",
+      "priority": "Medium",
+      "account": "Juniper Retail",
+      "accountId": 10,
+      "due": "2026-12-26",
+      "bucket": "mine"
+    },
+    {
+      "id": 11,
+      "type": "Renewal",
+      "priority": "Low",
+      "account": "Keystone Metals",
+      "accountId": 11,
+      "due": "2026-12-02",
+      "bucket": "team"
+    },
+    {
+      "id": 12,
+      "type": "Claims Follow-up",
+      "priority": "High",
+      "account": "Lumen Software",
+      "accountId": 12,
+      "due": "2026-12-17",
+      "bucket": "escalated"
+    },
+    {
+      "id": 13,
+      "type": "Compliance Review",
+      "priority": "Low",
+      "account": "Meridian Hotels",
+      "accountId": 13,
+      "due": "2026-12-11",
+      "bucket": "mine"
+    },
+    {
+      "id": 14,
+      "type": "Renewal",
+      "priority": "High",
+      "account": "Northwind Traders",
+      "accountId": 14,
+      "due": "2026-12-03",
+      "bucket": "team"
+    },
+    {
+      "id": 15,
+      "type": "New Quote",
+      "priority": "Low",
+      "account": "Orion Aerospace",
+      "accountId": 15,
+      "due": "2026-12-15",
+      "bucket": "escalated"
+    },
+    {
+      "id": 16,
+      "type": "Claims Follow-up",
+      "priority": "Medium",
+      "account": "Pioneer Agriculture",
+      "accountId": 16,
+      "due": "2026-12-05",
+      "bucket": "mine"
+    },
+    {
+      "id": 17,
+      "type": "Endorsement",
+      "priority": "High",
+      "account": "Quartz Mining",
+      "accountId": 17,
+      "due": "2026-12-24",
+      "bucket": "team"
+    },
+    {
+      "id": 18,
+      "type": "Endorsement",
+      "priority": "High",
+      "account": "Redwood Timber",
+      "accountId": 18,
+      "due": "2026-12-25",
+      "bucket": "escalated"
+    },
+    {
+      "id": 19,
+      "type": "Claims Follow-up",
+      "priority": "Medium",
+      "account": "Summit Pharma",
+      "accountId": 19,
+      "due": "2026-12-15",
+      "bucket": "mine"
+    },
+    {
+      "id": 20,
+      "type": "Compliance Review",
+      "priority": "High",
+      "account": "Titan Automotive",
+      "accountId": 20,
+      "due": "2026-12-10",
+      "bucket": "team"
+    },
+    {
+      "id": 21,
+      "type": "Claims Follow-up",
+      "priority": "High",
+      "account": "Union Textiles",
+      "accountId": 21,
+      "due": "2026-12-07",
+      "bucket": "escalated"
+    },
+    {
+      "id": 22,
+      "type": "Claims Follow-up",
+      "priority": "High",
+      "account": "Vertex Biotech",
+      "accountId": 22,
+      "due": "2026-12-21",
+      "bucket": "mine"
+    },
+    {
+      "id": 23,
+      "type": "Renewal",
+      "priority": "Low",
+      "account": "Westside Dental",
+      "accountId": 23,
+      "due": "2026-12-08",
+      "bucket": "team"
+    },
+    {
+      "id": 24,
+      "type": "Endorsement",
+      "priority": "High",
+      "account": "Zenith Airlines",
+      "accountId": 24,
+      "due": "2026-12-21",
+      "bucket": "escalated"
+    },
+    {
+      "id": 25,
+      "type": "Renewal",
+      "priority": "Low",
+      "account": "Acme Logistics",
+      "accountId": 1,
+      "due": "2026-12-16",
+      "bucket": "mine"
+    },
+    {
+      "id": 26,
+      "type": "Endorsement",
+      "priority": "Medium",
+      "account": "Birchwood Foods",
+      "accountId": 2,
+      "due": "2026-12-21",
+      "bucket": "team"
+    },
+    {
+      "id": 27,
+      "type": "Renewal",
+      "priority": "Low",
+      "account": "Cobalt Manufacturing",
+      "accountId": 3,
+      "due": "2026-12-07",
+      "bucket": "escalated"
+    },
+    {
+      "id": 28,
+      "type": "Compliance Review",
+      "priority": "High",
+      "account": "Delta Freight",
+      "accountId": 4,
+      "due": "2026-12-04",
+      "bucket": "mine"
+    },
+    {
+      "id": 29,
+      "type": "Claims Follow-up",
+      "priority": "High",
+      "account": "Evergreen Health",
+      "accountId": 5,
+      "due": "2026-12-07",
+      "bucket": "team"
+    },
+    {
+      "id": 30,
+      "type": "Endorsement",
+      "priority": "Low",
+      "account": "Fulton Construction",
+      "accountId": 6,
+      "due": "2026-12-20",
+      "bucket": "escalated"
+    },
+    {
+      "id": 31,
+      "type": "Endorsement",
+      "priority": "Medium",
+      "account": "Granite Energy",
+      "accountId": 7,
+      "due": "2026-12-08",
+      "bucket": "mine"
+    },
+    {
+      "id": 32,
+      "type": "Endorsement",
+      "priority": "High",
+      "account": "Harbor Marine",
+      "accountId": 8,
+      "due": "2026-12-28",
+      "bucket": "team"
+    },
+    {
+      "id": 33,
+      "type": "Compliance Review",
+      "priority": "High",
+      "account": "Ironclad Security",
+      "accountId": 9,
+      "due": "2026-12-07",
+      "bucket": "escalated"
+    },
+    {
+      "id": 34,
+      "type": "Claims Follow-up",
+      "priority": "Low",
+      "account": "Juniper Retail",
+      "accountId": 10,
+      "due": "2026-12-10",
+      "bucket": "mine"
+    },
+    {
+      "id": 35,
+      "type": "Compliance Review",
+      "priority": "High",
+      "account": "Keystone Metals",
+      "accountId": 11,
+      "due": "2026-12-28",
+      "bucket": "team"
+    },
+    {
+      "id": 36,
+      "type": "Claims Follow-up",
+      "priority": "Low",
+      "account": "Lumen Software",
+      "accountId": 12,
+      "due": "2026-12-12",
+      "bucket": "escalated"
+    }
+  ],
+  "goals": [
+    {
+      "id": 1,
+      "label": "Premium Written",
+      "current": 7.4,
+      "target": 10,
+      "unit": "M USD"
+    },
+    {
+      "id": 2,
+      "label": "Retention Rate",
+      "current": 86,
+      "target": 92,
+      "unit": "%"
+    },
+    {
+      "id": 3,
+      "label": "New Accounts",
+      "current": 9,
+      "target": 20,
+      "unit": ""
+    },
+    {
+      "id": 4,
+      "label": "Quote Turnaround",
+      "current": 28,
+      "target": 30,
+      "unit": "h"
+    }
+  ],
+  "news": [
+    {
+      "id": 1,
+      "title": "Commercial property rates climb 6% in Q4 as reinsurers tighten capacity",
+      "source": "Insurance Journal",
+      "publishedAt": "2026-12-02T08:30:00Z"
+    },
+    {
+      "id": 2,
+      "title": "Cyber losses prompt carriers to revisit aggregate exposure limits",
+      "source": "Reuters",
+      "publishedAt": "2026-12-01T14:10:00Z"
+    },
+    {
+      "id": 3,
+      "title": "Regulators propose new disclosure rules for marine underwriters",
+      "source": "Lloyd's List",
+      "publishedAt": "2026-11-30T09:45:00Z"
+    },
+    {
+      "id": 4,
+      "title": "Winter storm outlook raises catastrophe-loss concerns across the Midwest",
+      "source": "Bloomberg",
+      "publishedAt": "2026-11-29T17:20:00Z"
+    },
+    {
+      "id": 5,
+      "title": "Mid-market demand for parametric cover keeps growing",
+      "source": "Artemis",
+      "publishedAt": "2026-11-28T11:05:00Z"
+    }
+  ],
+  "performance": [
+    {
+      "id": 1,
+      "accountId": 1,
+      "month": "Jul",
+      "order": 0,
+      "premium": 100000,
+      "lossRatio": 54
+    },
+    {
+      "id": 2,
+      "accountId": 1,
+      "month": "Aug",
+      "order": 1,
+      "premium": 49000,
+      "lossRatio": 49
+    },
+    {
+      "id": 3,
+      "accountId": 1,
+      "month": "Sep",
+      "order": 2,
+      "premium": 58000,
+      "lossRatio": 40
+    },
+    {
+      "id": 4,
+      "accountId": 1,
+      "month": "Oct",
+      "order": 3,
+      "premium": 86000,
+      "lossRatio": 42
+    },
+    {
+      "id": 5,
+      "accountId": 1,
+      "month": "Nov",
+      "order": 4,
+      "premium": 70000,
+      "lossRatio": 65
+    },
+    {
+      "id": 6,
+      "accountId": 1,
+      "month": "Dec",
+      "order": 5,
+      "premium": 88000,
+      "lossRatio": 51
+    },
+    {
+      "id": 7,
+      "accountId": 2,
+      "month": "Jul",
+      "order": 0,
+      "premium": 91000,
+      "lossRatio": 52
+    },
+    {
+      "id": 8,
+      "accountId": 2,
+      "month": "Aug",
+      "order": 1,
+      "premium": 120000,
+      "lossRatio": 50
+    },
+    {
+      "id": 9,
+      "accountId": 2,
+      "month": "Sep",
+      "order": 2,
+      "premium": 31000,
+      "lossRatio": 85
+    },
+    {
+      "id": 10,
+      "accountId": 2,
+      "month": "Oct",
+      "order": 3,
+      "premium": 44000,
+      "lossRatio": 60
+    },
+    {
+      "id": 11,
+      "accountId": 2,
+      "month": "Nov",
+      "order": 4,
+      "premium": 34000,
+      "lossRatio": 83
+    },
+    {
+      "id": 12,
+      "accountId": 2,
+      "month": "Dec",
+      "order": 5,
+      "premium": 28000,
+      "lossRatio": 35
+    },
+    {
+      "id": 13,
+      "accountId": 3,
+      "month": "Jul",
+      "order": 0,
+      "premium": 32000,
+      "lossRatio": 49
+    },
+    {
+      "id": 14,
+      "accountId": 3,
+      "month": "Aug",
+      "order": 1,
+      "premium": 32000,
+      "lossRatio": 38
+    },
+    {
+      "id": 15,
+      "accountId": 3,
+      "month": "Sep",
+      "order": 2,
+      "premium": 114000,
+      "lossRatio": 43
+    },
+    {
+      "id": 16,
+      "accountId": 3,
+      "month": "Oct",
+      "order": 3,
+      "premium": 111000,
+      "lossRatio": 60
+    },
+    {
+      "id": 17,
+      "accountId": 3,
+      "month": "Nov",
+      "order": 4,
+      "premium": 84000,
+      "lossRatio": 40
+    },
+    {
+      "id": 18,
+      "accountId": 3,
+      "month": "Dec",
+      "order": 5,
+      "premium": 108000,
+      "lossRatio": 75
+    },
+    {
+      "id": 19,
+      "accountId": 4,
+      "month": "Jul",
+      "order": 0,
+      "premium": 51000,
+      "lossRatio": 72
+    },
+    {
+      "id": 20,
+      "accountId": 4,
+      "month": "Aug",
+      "order": 1,
+      "premium": 45000,
+      "lossRatio": 41
+    },
+    {
+      "id": 21,
+      "accountId": 4,
+      "month": "Sep",
+      "order": 2,
+      "premium": 60000,
+      "lossRatio": 45
+    },
+    {
+      "id": 22,
+      "accountId": 4,
+      "month": "Oct",
+      "order": 3,
+      "premium": 100000,
+      "lossRatio": 63
+    },
+    {
+      "id": 23,
+      "accountId": 4,
+      "month": "Nov",
+      "order": 4,
+      "premium": 41000,
+      "lossRatio": 61
+    },
+    {
+      "id": 24,
+      "accountId": 4,
+      "month": "Dec",
+      "order": 5,
+      "premium": 94000,
+      "lossRatio": 40
+    },
+    {
+      "id": 25,
+      "accountId": 5,
+      "month": "Jul",
+      "order": 0,
+      "premium": 75000,
+      "lossRatio": 56
+    },
+    {
+      "id": 26,
+      "accountId": 5,
+      "month": "Aug",
+      "order": 1,
+      "premium": 69000,
+      "lossRatio": 59
+    },
+    {
+      "id": 27,
+      "accountId": 5,
+      "month": "Sep",
+      "order": 2,
+      "premium": 80000,
+      "lossRatio": 44
+    },
+    {
+      "id": 28,
+      "accountId": 5,
+      "month": "Oct",
+      "order": 3,
+      "premium": 61000,
+      "lossRatio": 46
+    },
+    {
+      "id": 29,
+      "accountId": 5,
+      "month": "Nov",
+      "order": 4,
+      "premium": 49000,
+      "lossRatio": 72
+    },
+    {
+      "id": 30,
+      "accountId": 5,
+      "month": "Dec",
+      "order": 5,
+      "premium": 117000,
+      "lossRatio": 62
+    },
+    {
+      "id": 31,
+      "accountId": 6,
+      "month": "Jul",
+      "order": 0,
+      "premium": 68000,
+      "lossRatio": 62
+    },
+    {
+      "id": 32,
+      "accountId": 6,
+      "month": "Aug",
+      "order": 1,
+      "premium": 84000,
+      "lossRatio": 51
+    },
+    {
+      "id": 33,
+      "accountId": 6,
+      "month": "Sep",
+      "order": 2,
+      "premium": 117000,
+      "lossRatio": 45
+    },
+    {
+      "id": 34,
+      "accountId": 6,
+      "month": "Oct",
+      "order": 3,
+      "premium": 24000,
+      "lossRatio": 41
+    },
+    {
+      "id": 35,
+      "accountId": 6,
+      "month": "Nov",
+      "order": 4,
+      "premium": 61000,
+      "lossRatio": 48
+    },
+    {
+      "id": 36,
+      "accountId": 6,
+      "month": "Dec",
+      "order": 5,
+      "premium": 70000,
+      "lossRatio": 56
+    },
+    {
+      "id": 37,
+      "accountId": 7,
+      "month": "Jul",
+      "order": 0,
+      "premium": 66000,
+      "lossRatio": 61
+    },
+    {
+      "id": 38,
+      "accountId": 7,
+      "month": "Aug",
+      "order": 1,
+      "premium": 111000,
+      "lossRatio": 75
+    },
+    {
+      "id": 39,
+      "accountId": 7,
+      "month": "Sep",
+      "order": 2,
+      "premium": 47000,
+      "lossRatio": 67
+    },
+    {
+      "id": 40,
+      "accountId": 7,
+      "month": "Oct",
+      "order": 3,
+      "premium": 34000,
+      "lossRatio": 37
+    },
+    {
+      "id": 41,
+      "accountId": 7,
+      "month": "Nov",
+      "order": 4,
+      "premium": 114000,
+      "lossRatio": 62
+    },
+    {
+      "id": 42,
+      "accountId": 7,
+      "month": "Dec",
+      "order": 5,
+      "premium": 80000,
+      "lossRatio": 52
+    },
+    {
+      "id": 43,
+      "accountId": 8,
+      "month": "Jul",
+      "order": 0,
+      "premium": 23000,
+      "lossRatio": 84
+    },
+    {
+      "id": 44,
+      "accountId": 8,
+      "month": "Aug",
+      "order": 1,
+      "premium": 107000,
+      "lossRatio": 79
+    },
+    {
+      "id": 45,
+      "accountId": 8,
+      "month": "Sep",
+      "order": 2,
+      "premium": 63000,
+      "lossRatio": 49
+    },
+    {
+      "id": 46,
+      "accountId": 8,
+      "month": "Oct",
+      "order": 3,
+      "premium": 81000,
+      "lossRatio": 41
+    },
+    {
+      "id": 47,
+      "accountId": 8,
+      "month": "Nov",
+      "order": 4,
+      "premium": 61000,
+      "lossRatio": 63
+    },
+    {
+      "id": 48,
+      "accountId": 8,
+      "month": "Dec",
+      "order": 5,
+      "premium": 62000,
+      "lossRatio": 50
+    },
+    {
+      "id": 49,
+      "accountId": 9,
+      "month": "Jul",
+      "order": 0,
+      "premium": 20000,
+      "lossRatio": 41
+    },
+    {
+      "id": 50,
+      "accountId": 9,
+      "month": "Aug",
+      "order": 1,
+      "premium": 87000,
+      "lossRatio": 46
+    },
+    {
+      "id": 51,
+      "accountId": 9,
+      "month": "Sep",
+      "order": 2,
+      "premium": 81000,
+      "lossRatio": 63
+    },
+    {
+      "id": 52,
+      "accountId": 9,
+      "month": "Oct",
+      "order": 3,
+      "premium": 62000,
+      "lossRatio": 66
+    },
+    {
+      "id": 53,
+      "accountId": 9,
+      "month": "Nov",
+      "order": 4,
+      "premium": 49000,
+      "lossRatio": 66
+    },
+    {
+      "id": 54,
+      "accountId": 9,
+      "month": "Dec",
+      "order": 5,
+      "premium": 26000,
+      "lossRatio": 43
+    },
+    {
+      "id": 55,
+      "accountId": 10,
+      "month": "Jul",
+      "order": 0,
+      "premium": 80000,
+      "lossRatio": 82
+    },
+    {
+      "id": 56,
+      "accountId": 10,
+      "month": "Aug",
+      "order": 1,
+      "premium": 107000,
+      "lossRatio": 36
+    },
+    {
+      "id": 57,
+      "accountId": 10,
+      "month": "Sep",
+      "order": 2,
+      "premium": 80000,
+      "lossRatio": 56
+    },
+    {
+      "id": 58,
+      "accountId": 10,
+      "month": "Oct",
+      "order": 3,
+      "premium": 111000,
+      "lossRatio": 36
+    },
+    {
+      "id": 59,
+      "accountId": 10,
+      "month": "Nov",
+      "order": 4,
+      "premium": 45000,
+      "lossRatio": 37
+    },
+    {
+      "id": 60,
+      "accountId": 10,
+      "month": "Dec",
+      "order": 5,
+      "premium": 105000,
+      "lossRatio": 45
+    },
+    {
+      "id": 61,
+      "accountId": 11,
+      "month": "Jul",
+      "order": 0,
+      "premium": 89000,
+      "lossRatio": 53
+    },
+    {
+      "id": 62,
+      "accountId": 11,
+      "month": "Aug",
+      "order": 1,
+      "premium": 46000,
+      "lossRatio": 83
+    },
+    {
+      "id": 63,
+      "accountId": 11,
+      "month": "Sep",
+      "order": 2,
+      "premium": 77000,
+      "lossRatio": 77
+    },
+    {
+      "id": 64,
+      "accountId": 11,
+      "month": "Oct",
+      "order": 3,
+      "premium": 83000,
+      "lossRatio": 57
+    },
+    {
+      "id": 65,
+      "accountId": 11,
+      "month": "Nov",
+      "order": 4,
+      "premium": 67000,
+      "lossRatio": 39
+    },
+    {
+      "id": 66,
+      "accountId": 11,
+      "month": "Dec",
+      "order": 5,
+      "premium": 97000,
+      "lossRatio": 42
+    },
+    {
+      "id": 67,
+      "accountId": 12,
+      "month": "Jul",
+      "order": 0,
+      "premium": 51000,
+      "lossRatio": 80
+    },
+    {
+      "id": 68,
+      "accountId": 12,
+      "month": "Aug",
+      "order": 1,
+      "premium": 82000,
+      "lossRatio": 67
+    },
+    {
+      "id": 69,
+      "accountId": 12,
+      "month": "Sep",
+      "order": 2,
+      "premium": 84000,
+      "lossRatio": 82
+    },
+    {
+      "id": 70,
+      "accountId": 12,
+      "month": "Oct",
+      "order": 3,
+      "premium": 98000,
+      "lossRatio": 54
+    },
+    {
+      "id": 71,
+      "accountId": 12,
+      "month": "Nov",
+      "order": 4,
+      "premium": 74000,
+      "lossRatio": 80
+    },
+    {
+      "id": 72,
+      "accountId": 12,
+      "month": "Dec",
+      "order": 5,
+      "premium": 65000,
+      "lossRatio": 85
+    },
+    {
+      "id": 73,
+      "accountId": 13,
+      "month": "Jul",
+      "order": 0,
+      "premium": 83000,
+      "lossRatio": 43
+    },
+    {
+      "id": 74,
+      "accountId": 13,
+      "month": "Aug",
+      "order": 1,
+      "premium": 38000,
+      "lossRatio": 58
+    },
+    {
+      "id": 75,
+      "accountId": 13,
+      "month": "Sep",
+      "order": 2,
+      "premium": 98000,
+      "lossRatio": 80
+    },
+    {
+      "id": 76,
+      "accountId": 13,
+      "month": "Oct",
+      "order": 3,
+      "premium": 51000,
+      "lossRatio": 63
+    },
+    {
+      "id": 77,
+      "accountId": 13,
+      "month": "Nov",
+      "order": 4,
+      "premium": 102000,
+      "lossRatio": 77
+    },
+    {
+      "id": 78,
+      "accountId": 13,
+      "month": "Dec",
+      "order": 5,
+      "premium": 33000,
+      "lossRatio": 62
+    },
+    {
+      "id": 79,
+      "accountId": 14,
+      "month": "Jul",
+      "order": 0,
+      "premium": 49000,
+      "lossRatio": 40
+    },
+    {
+      "id": 80,
+      "accountId": 14,
+      "month": "Aug",
+      "order": 1,
+      "premium": 56000,
+      "lossRatio": 67
+    },
+    {
+      "id": 81,
+      "accountId": 14,
+      "month": "Sep",
+      "order": 2,
+      "premium": 31000,
+      "lossRatio": 70
+    },
+    {
+      "id": 82,
+      "accountId": 14,
+      "month": "Oct",
+      "order": 3,
+      "premium": 72000,
+      "lossRatio": 52
+    },
+    {
+      "id": 83,
+      "accountId": 14,
+      "month": "Nov",
+      "order": 4,
+      "premium": 70000,
+      "lossRatio": 49
+    },
+    {
+      "id": 84,
+      "accountId": 14,
+      "month": "Dec",
+      "order": 5,
+      "premium": 60000,
+      "lossRatio": 45
+    },
+    {
+      "id": 85,
+      "accountId": 15,
+      "month": "Jul",
+      "order": 0,
+      "premium": 95000,
+      "lossRatio": 44
+    },
+    {
+      "id": 86,
+      "accountId": 15,
+      "month": "Aug",
+      "order": 1,
+      "premium": 21000,
+      "lossRatio": 68
+    },
+    {
+      "id": 87,
+      "accountId": 15,
+      "month": "Sep",
+      "order": 2,
+      "premium": 85000,
+      "lossRatio": 79
+    },
+    {
+      "id": 88,
+      "accountId": 15,
+      "month": "Oct",
+      "order": 3,
+      "premium": 74000,
+      "lossRatio": 63
+    },
+    {
+      "id": 89,
+      "accountId": 15,
+      "month": "Nov",
+      "order": 4,
+      "premium": 82000,
+      "lossRatio": 61
+    },
+    {
+      "id": 90,
+      "accountId": 15,
+      "month": "Dec",
+      "order": 5,
+      "premium": 93000,
+      "lossRatio": 76
+    },
+    {
+      "id": 91,
+      "accountId": 16,
+      "month": "Jul",
+      "order": 0,
+      "premium": 116000,
+      "lossRatio": 63
+    },
+    {
+      "id": 92,
+      "accountId": 16,
+      "month": "Aug",
+      "order": 1,
+      "premium": 31000,
+      "lossRatio": 64
+    },
+    {
+      "id": 93,
+      "accountId": 16,
+      "month": "Sep",
+      "order": 2,
+      "premium": 101000,
+      "lossRatio": 83
+    },
+    {
+      "id": 94,
+      "accountId": 16,
+      "month": "Oct",
+      "order": 3,
+      "premium": 30000,
+      "lossRatio": 58
+    },
+    {
+      "id": 95,
+      "accountId": 16,
+      "month": "Nov",
+      "order": 4,
+      "premium": 104000,
+      "lossRatio": 69
+    },
+    {
+      "id": 96,
+      "accountId": 16,
+      "month": "Dec",
+      "order": 5,
+      "premium": 120000,
+      "lossRatio": 52
+    },
+    {
+      "id": 97,
+      "accountId": 17,
+      "month": "Jul",
+      "order": 0,
+      "premium": 89000,
+      "lossRatio": 43
+    },
+    {
+      "id": 98,
+      "accountId": 17,
+      "month": "Aug",
+      "order": 1,
+      "premium": 106000,
+      "lossRatio": 44
+    },
+    {
+      "id": 99,
+      "accountId": 17,
+      "month": "Sep",
+      "order": 2,
+      "premium": 66000,
+      "lossRatio": 61
+    },
+    {
+      "id": 100,
+      "accountId": 17,
+      "month": "Oct",
+      "order": 3,
+      "premium": 76000,
+      "lossRatio": 59
+    },
+    {
+      "id": 101,
+      "accountId": 17,
+      "month": "Nov",
+      "order": 4,
+      "premium": 86000,
+      "lossRatio": 58
+    },
+    {
+      "id": 102,
+      "accountId": 17,
+      "month": "Dec",
+      "order": 5,
+      "premium": 93000,
+      "lossRatio": 73
+    },
+    {
+      "id": 103,
+      "accountId": 18,
+      "month": "Jul",
+      "order": 0,
+      "premium": 31000,
+      "lossRatio": 51
+    },
+    {
+      "id": 104,
+      "accountId": 18,
+      "month": "Aug",
+      "order": 1,
+      "premium": 64000,
+      "lossRatio": 45
+    },
+    {
+      "id": 105,
+      "accountId": 18,
+      "month": "Sep",
+      "order": 2,
+      "premium": 57000,
+      "lossRatio": 68
+    },
+    {
+      "id": 106,
+      "accountId": 18,
+      "month": "Oct",
+      "order": 3,
+      "premium": 102000,
+      "lossRatio": 54
+    },
+    {
+      "id": 107,
+      "accountId": 18,
+      "month": "Nov",
+      "order": 4,
+      "premium": 64000,
+      "lossRatio": 64
+    },
+    {
+      "id": 108,
+      "accountId": 18,
+      "month": "Dec",
+      "order": 5,
+      "premium": 69000,
+      "lossRatio": 53
+    },
+    {
+      "id": 109,
+      "accountId": 19,
+      "month": "Jul",
+      "order": 0,
+      "premium": 82000,
+      "lossRatio": 82
+    },
+    {
+      "id": 110,
+      "accountId": 19,
+      "month": "Aug",
+      "order": 1,
+      "premium": 21000,
+      "lossRatio": 78
+    },
+    {
+      "id": 111,
+      "accountId": 19,
+      "month": "Sep",
+      "order": 2,
+      "premium": 27000,
+      "lossRatio": 62
+    },
+    {
+      "id": 112,
+      "accountId": 19,
+      "month": "Oct",
+      "order": 3,
+      "premium": 109000,
+      "lossRatio": 80
+    },
+    {
+      "id": 113,
+      "accountId": 19,
+      "month": "Nov",
+      "order": 4,
+      "premium": 68000,
+      "lossRatio": 74
+    },
+    {
+      "id": 114,
+      "accountId": 19,
+      "month": "Dec",
+      "order": 5,
+      "premium": 95000,
+      "lossRatio": 66
+    },
+    {
+      "id": 115,
+      "accountId": 20,
+      "month": "Jul",
+      "order": 0,
+      "premium": 111000,
+      "lossRatio": 71
+    },
+    {
+      "id": 116,
+      "accountId": 20,
+      "month": "Aug",
+      "order": 1,
+      "premium": 83000,
+      "lossRatio": 39
+    },
+    {
+      "id": 117,
+      "accountId": 20,
+      "month": "Sep",
+      "order": 2,
+      "premium": 97000,
+      "lossRatio": 52
+    },
+    {
+      "id": 118,
+      "accountId": 20,
+      "month": "Oct",
+      "order": 3,
+      "premium": 34000,
+      "lossRatio": 69
+    },
+    {
+      "id": 119,
+      "accountId": 20,
+      "month": "Nov",
+      "order": 4,
+      "premium": 101000,
+      "lossRatio": 78
+    },
+    {
+      "id": 120,
+      "accountId": 20,
+      "month": "Dec",
+      "order": 5,
+      "premium": 51000,
+      "lossRatio": 36
+    },
+    {
+      "id": 121,
+      "accountId": 21,
+      "month": "Jul",
+      "order": 0,
+      "premium": 101000,
+      "lossRatio": 84
+    },
+    {
+      "id": 122,
+      "accountId": 21,
+      "month": "Aug",
+      "order": 1,
+      "premium": 28000,
+      "lossRatio": 38
+    },
+    {
+      "id": 123,
+      "accountId": 21,
+      "month": "Sep",
+      "order": 2,
+      "premium": 80000,
+      "lossRatio": 64
+    },
+    {
+      "id": 124,
+      "accountId": 21,
+      "month": "Oct",
+      "order": 3,
+      "premium": 71000,
+      "lossRatio": 79
+    },
+    {
+      "id": 125,
+      "accountId": 21,
+      "month": "Nov",
+      "order": 4,
+      "premium": 81000,
+      "lossRatio": 52
+    },
+    {
+      "id": 126,
+      "accountId": 21,
+      "month": "Dec",
+      "order": 5,
+      "premium": 108000,
+      "lossRatio": 57
+    },
+    {
+      "id": 127,
+      "accountId": 22,
+      "month": "Jul",
+      "order": 0,
+      "premium": 71000,
+      "lossRatio": 71
+    },
+    {
+      "id": 128,
+      "accountId": 22,
+      "month": "Aug",
+      "order": 1,
+      "premium": 30000,
+      "lossRatio": 53
+    },
+    {
+      "id": 129,
+      "accountId": 22,
+      "month": "Sep",
+      "order": 2,
+      "premium": 76000,
+      "lossRatio": 70
+    },
+    {
+      "id": 130,
+      "accountId": 22,
+      "month": "Oct",
+      "order": 3,
+      "premium": 20000,
+      "lossRatio": 70
+    },
+    {
+      "id": 131,
+      "accountId": 22,
+      "month": "Nov",
+      "order": 4,
+      "premium": 61000,
+      "lossRatio": 63
+    },
+    {
+      "id": 132,
+      "accountId": 22,
+      "month": "Dec",
+      "order": 5,
+      "premium": 74000,
+      "lossRatio": 60
+    },
+    {
+      "id": 133,
+      "accountId": 23,
+      "month": "Jul",
+      "order": 0,
+      "premium": 117000,
+      "lossRatio": 56
+    },
+    {
+      "id": 134,
+      "accountId": 23,
+      "month": "Aug",
+      "order": 1,
+      "premium": 42000,
+      "lossRatio": 47
+    },
+    {
+      "id": 135,
+      "accountId": 23,
+      "month": "Sep",
+      "order": 2,
+      "premium": 99000,
+      "lossRatio": 69
+    },
+    {
+      "id": 136,
+      "accountId": 23,
+      "month": "Oct",
+      "order": 3,
+      "premium": 81000,
+      "lossRatio": 52
+    },
+    {
+      "id": 137,
+      "accountId": 23,
+      "month": "Nov",
+      "order": 4,
+      "premium": 64000,
+      "lossRatio": 43
+    },
+    {
+      "id": 138,
+      "accountId": 23,
+      "month": "Dec",
+      "order": 5,
+      "premium": 32000,
+      "lossRatio": 49
+    },
+    {
+      "id": 139,
+      "accountId": 24,
+      "month": "Jul",
+      "order": 0,
+      "premium": 93000,
+      "lossRatio": 47
+    },
+    {
+      "id": 140,
+      "accountId": 24,
+      "month": "Aug",
+      "order": 1,
+      "premium": 38000,
+      "lossRatio": 59
+    },
+    {
+      "id": 141,
+      "accountId": 24,
+      "month": "Sep",
+      "order": 2,
+      "premium": 117000,
+      "lossRatio": 62
+    },
+    {
+      "id": 142,
+      "accountId": 24,
+      "month": "Oct",
+      "order": 3,
+      "premium": 47000,
+      "lossRatio": 57
+    },
+    {
+      "id": 143,
+      "accountId": 24,
+      "month": "Nov",
+      "order": 4,
+      "premium": 96000,
+      "lossRatio": 60
+    },
+    {
+      "id": 144,
+      "accountId": 24,
+      "month": "Dec",
+      "order": 5,
+      "premium": 97000,
+      "lossRatio": 83
+    }
+  ],
+  "winnability": [
+    {
+      "id": 1,
+      "accountId": 1,
+      "factor": "Pricing fit",
+      "score": 68
+    },
+    {
+      "id": 2,
+      "accountId": 1,
+      "factor": "Appetite match",
+      "score": 39
+    },
+    {
+      "id": 3,
+      "accountId": 1,
+      "factor": "Relationship",
+      "score": 68
+    },
+    {
+      "id": 4,
+      "accountId": 1,
+      "factor": "Competition",
+      "score": 86
+    },
+    {
+      "id": 5,
+      "accountId": 1,
+      "factor": "Timing",
+      "score": 75
+    },
+    {
+      "id": 6,
+      "accountId": 2,
+      "factor": "Pricing fit",
+      "score": 45
+    },
+    {
+      "id": 7,
+      "accountId": 2,
+      "factor": "Appetite match",
+      "score": 54
+    },
+    {
+      "id": 8,
+      "accountId": 2,
+      "factor": "Relationship",
+      "score": 70
+    },
+    {
+      "id": 9,
+      "accountId": 2,
+      "factor": "Competition",
+      "score": 30
+    },
+    {
+      "id": 10,
+      "accountId": 2,
+      "factor": "Timing",
+      "score": 95
+    },
+    {
+      "id": 11,
+      "accountId": 3,
+      "factor": "Pricing fit",
+      "score": 47
+    },
+    {
+      "id": 12,
+      "accountId": 3,
+      "factor": "Appetite match",
+      "score": 34
+    },
+    {
+      "id": 13,
+      "accountId": 3,
+      "factor": "Relationship",
+      "score": 79
+    },
+    {
+      "id": 14,
+      "accountId": 3,
+      "factor": "Competition",
+      "score": 70
+    },
+    {
+      "id": 15,
+      "accountId": 3,
+      "factor": "Timing",
+      "score": 93
+    },
+    {
+      "id": 16,
+      "accountId": 4,
+      "factor": "Pricing fit",
+      "score": 62
+    },
+    {
+      "id": 17,
+      "accountId": 4,
+      "factor": "Appetite match",
+      "score": 82
+    },
+    {
+      "id": 18,
+      "accountId": 4,
+      "factor": "Relationship",
+      "score": 40
+    },
+    {
+      "id": 19,
+      "accountId": 4,
+      "factor": "Competition",
+      "score": 94
+    },
+    {
+      "id": 20,
+      "accountId": 4,
+      "factor": "Timing",
+      "score": 91
+    },
+    {
+      "id": 21,
+      "accountId": 5,
+      "factor": "Pricing fit",
+      "score": 41
+    },
+    {
+      "id": 22,
+      "accountId": 5,
+      "factor": "Appetite match",
+      "score": 38
+    },
+    {
+      "id": 23,
+      "accountId": 5,
+      "factor": "Relationship",
+      "score": 85
+    },
+    {
+      "id": 24,
+      "accountId": 5,
+      "factor": "Competition",
+      "score": 76
+    },
+    {
+      "id": 25,
+      "accountId": 5,
+      "factor": "Timing",
+      "score": 31
+    },
+    {
+      "id": 26,
+      "accountId": 6,
+      "factor": "Pricing fit",
+      "score": 92
+    },
+    {
+      "id": 27,
+      "accountId": 6,
+      "factor": "Appetite match",
+      "score": 88
+    },
+    {
+      "id": 28,
+      "accountId": 6,
+      "factor": "Relationship",
+      "score": 89
+    },
+    {
+      "id": 29,
+      "accountId": 6,
+      "factor": "Competition",
+      "score": 34
+    },
+    {
+      "id": 30,
+      "accountId": 6,
+      "factor": "Timing",
+      "score": 68
+    },
+    {
+      "id": 31,
+      "accountId": 7,
+      "factor": "Pricing fit",
+      "score": 68
+    },
+    {
+      "id": 32,
+      "accountId": 7,
+      "factor": "Appetite match",
+      "score": 60
+    },
+    {
+      "id": 33,
+      "accountId": 7,
+      "factor": "Relationship",
+      "score": 58
+    },
+    {
+      "id": 34,
+      "accountId": 7,
+      "factor": "Competition",
+      "score": 76
+    },
+    {
+      "id": 35,
+      "accountId": 7,
+      "factor": "Timing",
+      "score": 56
+    },
+    {
+      "id": 36,
+      "accountId": 8,
+      "factor": "Pricing fit",
+      "score": 55
+    },
+    {
+      "id": 37,
+      "accountId": 8,
+      "factor": "Appetite match",
+      "score": 65
+    },
+    {
+      "id": 38,
+      "accountId": 8,
+      "factor": "Relationship",
+      "score": 60
+    },
+    {
+      "id": 39,
+      "accountId": 8,
+      "factor": "Competition",
+      "score": 67
+    },
+    {
+      "id": 40,
+      "accountId": 8,
+      "factor": "Timing",
+      "score": 89
+    },
+    {
+      "id": 41,
+      "accountId": 9,
+      "factor": "Pricing fit",
+      "score": 50
+    },
+    {
+      "id": 42,
+      "accountId": 9,
+      "factor": "Appetite match",
+      "score": 57
+    },
+    {
+      "id": 43,
+      "accountId": 9,
+      "factor": "Relationship",
+      "score": 91
+    },
+    {
+      "id": 44,
+      "accountId": 9,
+      "factor": "Competition",
+      "score": 31
+    },
+    {
+      "id": 45,
+      "accountId": 9,
+      "factor": "Timing",
+      "score": 75
+    },
+    {
+      "id": 46,
+      "accountId": 10,
+      "factor": "Pricing fit",
+      "score": 44
+    },
+    {
+      "id": 47,
+      "accountId": 10,
+      "factor": "Appetite match",
+      "score": 77
+    },
+    {
+      "id": 48,
+      "accountId": 10,
+      "factor": "Relationship",
+      "score": 62
+    },
+    {
+      "id": 49,
+      "accountId": 10,
+      "factor": "Competition",
+      "score": 46
+    },
+    {
+      "id": 50,
+      "accountId": 10,
+      "factor": "Timing",
+      "score": 30
+    },
+    {
+      "id": 51,
+      "accountId": 11,
+      "factor": "Pricing fit",
+      "score": 95
+    },
+    {
+      "id": 52,
+      "accountId": 11,
+      "factor": "Appetite match",
+      "score": 94
+    },
+    {
+      "id": 53,
+      "accountId": 11,
+      "factor": "Relationship",
+      "score": 58
+    },
+    {
+      "id": 54,
+      "accountId": 11,
+      "factor": "Competition",
+      "score": 62
+    },
+    {
+      "id": 55,
+      "accountId": 11,
+      "factor": "Timing",
+      "score": 42
+    },
+    {
+      "id": 56,
+      "accountId": 12,
+      "factor": "Pricing fit",
+      "score": 45
+    },
+    {
+      "id": 57,
+      "accountId": 12,
+      "factor": "Appetite match",
+      "score": 63
+    },
+    {
+      "id": 58,
+      "accountId": 12,
+      "factor": "Relationship",
+      "score": 61
+    },
+    {
+      "id": 59,
+      "accountId": 12,
+      "factor": "Competition",
+      "score": 79
+    },
+    {
+      "id": 60,
+      "accountId": 12,
+      "factor": "Timing",
+      "score": 94
+    },
+    {
+      "id": 61,
+      "accountId": 13,
+      "factor": "Pricing fit",
+      "score": 88
+    },
+    {
+      "id": 62,
+      "accountId": 13,
+      "factor": "Appetite match",
+      "score": 77
+    },
+    {
+      "id": 63,
+      "accountId": 13,
+      "factor": "Relationship",
+      "score": 84
+    },
+    {
+      "id": 64,
+      "accountId": 13,
+      "factor": "Competition",
+      "score": 95
+    },
+    {
+      "id": 65,
+      "accountId": 13,
+      "factor": "Timing",
+      "score": 54
+    },
+    {
+      "id": 66,
+      "accountId": 14,
+      "factor": "Pricing fit",
+      "score": 35
+    },
+    {
+      "id": 67,
+      "accountId": 14,
+      "factor": "Appetite match",
+      "score": 63
+    },
+    {
+      "id": 68,
+      "accountId": 14,
+      "factor": "Relationship",
+      "score": 82
+    },
+    {
+      "id": 69,
+      "accountId": 14,
+      "factor": "Competition",
+      "score": 94
+    },
+    {
+      "id": 70,
+      "accountId": 14,
+      "factor": "Timing",
+      "score": 59
+    },
+    {
+      "id": 71,
+      "accountId": 15,
+      "factor": "Pricing fit",
+      "score": 74
+    },
+    {
+      "id": 72,
+      "accountId": 15,
+      "factor": "Appetite match",
+      "score": 59
+    },
+    {
+      "id": 73,
+      "accountId": 15,
+      "factor": "Relationship",
+      "score": 44
+    },
+    {
+      "id": 74,
+      "accountId": 15,
+      "factor": "Competition",
+      "score": 43
+    },
+    {
+      "id": 75,
+      "accountId": 15,
+      "factor": "Timing",
+      "score": 38
+    },
+    {
+      "id": 76,
+      "accountId": 16,
+      "factor": "Pricing fit",
+      "score": 82
+    },
+    {
+      "id": 77,
+      "accountId": 16,
+      "factor": "Appetite match",
+      "score": 34
+    },
+    {
+      "id": 78,
+      "accountId": 16,
+      "factor": "Relationship",
+      "score": 94
+    },
+    {
+      "id": 79,
+      "accountId": 16,
+      "factor": "Competition",
+      "score": 72
+    },
+    {
+      "id": 80,
+      "accountId": 16,
+      "factor": "Timing",
+      "score": 34
+    },
+    {
+      "id": 81,
+      "accountId": 17,
+      "factor": "Pricing fit",
+      "score": 95
+    },
+    {
+      "id": 82,
+      "accountId": 17,
+      "factor": "Appetite match",
+      "score": 49
+    },
+    {
+      "id": 83,
+      "accountId": 17,
+      "factor": "Relationship",
+      "score": 76
+    },
+    {
+      "id": 84,
+      "accountId": 17,
+      "factor": "Competition",
+      "score": 50
+    },
+    {
+      "id": 85,
+      "accountId": 17,
+      "factor": "Timing",
+      "score": 88
+    },
+    {
+      "id": 86,
+      "accountId": 18,
+      "factor": "Pricing fit",
+      "score": 90
+    },
+    {
+      "id": 87,
+      "accountId": 18,
+      "factor": "Appetite match",
+      "score": 88
+    },
+    {
+      "id": 88,
+      "accountId": 18,
+      "factor": "Relationship",
+      "score": 57
+    },
+    {
+      "id": 89,
+      "accountId": 18,
+      "factor": "Competition",
+      "score": 80
+    },
+    {
+      "id": 90,
+      "accountId": 18,
+      "factor": "Timing",
+      "score": 76
+    },
+    {
+      "id": 91,
+      "accountId": 19,
+      "factor": "Pricing fit",
+      "score": 80
+    },
+    {
+      "id": 92,
+      "accountId": 19,
+      "factor": "Appetite match",
+      "score": 58
+    },
+    {
+      "id": 93,
+      "accountId": 19,
+      "factor": "Relationship",
+      "score": 60
+    },
+    {
+      "id": 94,
+      "accountId": 19,
+      "factor": "Competition",
+      "score": 92
+    },
+    {
+      "id": 95,
+      "accountId": 19,
+      "factor": "Timing",
+      "score": 59
+    },
+    {
+      "id": 96,
+      "accountId": 20,
+      "factor": "Pricing fit",
+      "score": 66
+    },
+    {
+      "id": 97,
+      "accountId": 20,
+      "factor": "Appetite match",
+      "score": 47
+    },
+    {
+      "id": 98,
+      "accountId": 20,
+      "factor": "Relationship",
+      "score": 52
+    },
+    {
+      "id": 99,
+      "accountId": 20,
+      "factor": "Competition",
+      "score": 52
+    },
+    {
+      "id": 100,
+      "accountId": 20,
+      "factor": "Timing",
+      "score": 63
+    },
+    {
+      "id": 101,
+      "accountId": 21,
+      "factor": "Pricing fit",
+      "score": 57
+    },
+    {
+      "id": 102,
+      "accountId": 21,
+      "factor": "Appetite match",
+      "score": 52
+    },
+    {
+      "id": 103,
+      "accountId": 21,
+      "factor": "Relationship",
+      "score": 33
+    },
+    {
+      "id": 104,
+      "accountId": 21,
+      "factor": "Competition",
+      "score": 30
+    },
+    {
+      "id": 105,
+      "accountId": 21,
+      "factor": "Timing",
+      "score": 78
+    },
+    {
+      "id": 106,
+      "accountId": 22,
+      "factor": "Pricing fit",
+      "score": 41
+    },
+    {
+      "id": 107,
+      "accountId": 22,
+      "factor": "Appetite match",
+      "score": 89
+    },
+    {
+      "id": 108,
+      "accountId": 22,
+      "factor": "Relationship",
+      "score": 35
+    },
+    {
+      "id": 109,
+      "accountId": 22,
+      "factor": "Competition",
+      "score": 30
+    },
+    {
+      "id": 110,
+      "accountId": 22,
+      "factor": "Timing",
+      "score": 81
+    },
+    {
+      "id": 111,
+      "accountId": 23,
+      "factor": "Pricing fit",
+      "score": 86
+    },
+    {
+      "id": 112,
+      "accountId": 23,
+      "factor": "Appetite match",
+      "score": 68
+    },
+    {
+      "id": 113,
+      "accountId": 23,
+      "factor": "Relationship",
+      "score": 43
+    },
+    {
+      "id": 114,
+      "accountId": 23,
+      "factor": "Competition",
+      "score": 70
+    },
+    {
+      "id": 115,
+      "accountId": 23,
+      "factor": "Timing",
+      "score": 50
+    },
+    {
+      "id": 116,
+      "accountId": 24,
+      "factor": "Pricing fit",
+      "score": 47
+    },
+    {
+      "id": 117,
+      "accountId": 24,
+      "factor": "Appetite match",
+      "score": 42
+    },
+    {
+      "id": 118,
+      "accountId": 24,
+      "factor": "Relationship",
+      "score": 76
+    },
+    {
+      "id": 119,
+      "accountId": 24,
+      "factor": "Competition",
+      "score": 81
+    },
+    {
+      "id": 120,
+      "accountId": 24,
+      "factor": "Timing",
+      "score": 70
+    }
+  ],
+  "compliance": [
+    {
+      "id": 1,
+      "accountId": 1,
+      "item": "Loss runs received",
+      "status": "Complete"
+    },
+    {
+      "id": 2,
+      "accountId": 1,
+      "item": "KYC / Sanctions check",
+      "status": "Complete"
+    },
+    {
+      "id": 3,
+      "accountId": 1,
+      "item": "Broker agreement",
+      "status": "Expired"
+    },
+    {
+      "id": 4,
+      "accountId": 1,
+      "item": "Financial statements",
+      "status": "Complete"
+    },
+    {
+      "id": 5,
+      "accountId": 2,
+      "item": "Loss runs received",
+      "status": "Complete"
+    },
+    {
+      "id": 6,
+      "accountId": 2,
+      "item": "KYC / Sanctions check",
+      "status": "Complete"
+    },
+    {
+      "id": 7,
+      "accountId": 2,
+      "item": "Broker agreement",
+      "status": "Expired"
+    },
+    {
+      "id": 8,
+      "accountId": 2,
+      "item": "Financial statements",
+      "status": "Pending"
+    },
+    {
+      "id": 9,
+      "accountId": 3,
+      "item": "Loss runs received",
+      "status": "Complete"
+    },
+    {
+      "id": 10,
+      "accountId": 3,
+      "item": "KYC / Sanctions check",
+      "status": "Complete"
+    },
+    {
+      "id": 11,
+      "accountId": 3,
+      "item": "Broker agreement",
+      "status": "Complete"
+    },
+    {
+      "id": 12,
+      "accountId": 3,
+      "item": "Financial statements",
+      "status": "Missing"
+    },
+    {
+      "id": 13,
+      "accountId": 4,
+      "item": "Loss runs received",
+      "status": "Complete"
+    },
+    {
+      "id": 14,
+      "accountId": 4,
+      "item": "KYC / Sanctions check",
+      "status": "Pending"
+    },
+    {
+      "id": 15,
+      "accountId": 4,
+      "item": "Broker agreement",
+      "status": "Expired"
+    },
+    {
+      "id": 16,
+      "accountId": 4,
+      "item": "Financial statements",
+      "status": "Pending"
+    },
+    {
+      "id": 17,
+      "accountId": 5,
+      "item": "Loss runs received",
+      "status": "Complete"
+    },
+    {
+      "id": 18,
+      "accountId": 5,
+      "item": "KYC / Sanctions check",
+      "status": "Complete"
+    },
+    {
+      "id": 19,
+      "accountId": 5,
+      "item": "Broker agreement",
+      "status": "Expired"
+    },
+    {
+      "id": 20,
+      "accountId": 5,
+      "item": "Financial statements",
+      "status": "Pending"
+    },
+    {
+      "id": 21,
+      "accountId": 6,
+      "item": "Loss runs received",
+      "status": "Complete"
+    },
+    {
+      "id": 22,
+      "accountId": 6,
+      "item": "KYC / Sanctions check",
+      "status": "Pending"
+    },
+    {
+      "id": 23,
+      "accountId": 6,
+      "item": "Broker agreement",
+      "status": "Complete"
+    },
+    {
+      "id": 24,
+      "accountId": 6,
+      "item": "Financial statements",
+      "status": "Pending"
+    },
+    {
+      "id": 25,
+      "accountId": 7,
+      "item": "Loss runs received",
+      "status": "Complete"
+    },
+    {
+      "id": 26,
+      "accountId": 7,
+      "item": "KYC / Sanctions check",
+      "status": "Complete"
+    },
+    {
+      "id": 27,
+      "accountId": 7,
+      "item": "Broker agreement",
+      "status": "Expired"
+    },
+    {
+      "id": 28,
+      "accountId": 7,
+      "item": "Financial statements",
+      "status": "Missing"
+    },
+    {
+      "id": 29,
+      "accountId": 8,
+      "item": "Loss runs received",
+      "status": "Complete"
+    },
+    {
+      "id": 30,
+      "accountId": 8,
+      "item": "KYC / Sanctions check",
+      "status": "Pending"
+    },
+    {
+      "id": 31,
+      "accountId": 8,
+      "item": "Broker agreement",
+      "status": "Complete"
+    },
+    {
+      "id": 32,
+      "accountId": 8,
+      "item": "Financial statements",
+      "status": "Missing"
+    },
+    {
+      "id": 33,
+      "accountId": 9,
+      "item": "Loss runs received",
+      "status": "Complete"
+    },
+    {
+      "id": 34,
+      "accountId": 9,
+      "item": "KYC / Sanctions check",
+      "status": "Complete"
+    },
+    {
+      "id": 35,
+      "accountId": 9,
+      "item": "Broker agreement",
+      "status": "Complete"
+    },
+    {
+      "id": 36,
+      "accountId": 9,
+      "item": "Financial statements",
+      "status": "Missing"
+    },
+    {
+      "id": 37,
+      "accountId": 10,
+      "item": "Loss runs received",
+      "status": "Complete"
+    },
+    {
+      "id": 38,
+      "accountId": 10,
+      "item": "KYC / Sanctions check",
+      "status": "Complete"
+    },
+    {
+      "id": 39,
+      "accountId": 10,
+      "item": "Broker agreement",
+      "status": "Complete"
+    },
+    {
+      "id": 40,
+      "accountId": 10,
+      "item": "Financial statements",
+      "status": "Pending"
+    },
+    {
+      "id": 41,
+      "accountId": 11,
+      "item": "Loss runs received",
+      "status": "Complete"
+    },
+    {
+      "id": 42,
+      "accountId": 11,
+      "item": "KYC / Sanctions check",
+      "status": "Complete"
+    },
+    {
+      "id": 43,
+      "accountId": 11,
+      "item": "Broker agreement",
+      "status": "Complete"
+    },
+    {
+      "id": 44,
+      "accountId": 11,
+      "item": "Financial statements",
+      "status": "Pending"
+    },
+    {
+      "id": 45,
+      "accountId": 12,
+      "item": "Loss runs received",
+      "status": "Complete"
+    },
+    {
+      "id": 46,
+      "accountId": 12,
+      "item": "KYC / Sanctions check",
+      "status": "Complete"
+    },
+    {
+      "id": 47,
+      "accountId": 12,
+      "item": "Broker agreement",
+      "status": "Expired"
+    },
+    {
+      "id": 48,
+      "accountId": 12,
+      "item": "Financial statements",
+      "status": "Complete"
+    },
+    {
+      "id": 49,
+      "accountId": 13,
+      "item": "Loss runs received",
+      "status": "Complete"
+    },
+    {
+      "id": 50,
+      "accountId": 13,
+      "item": "KYC / Sanctions check",
+      "status": "Complete"
+    },
+    {
+      "id": 51,
+      "accountId": 13,
+      "item": "Broker agreement",
+      "status": "Complete"
+    },
+    {
+      "id": 52,
+      "accountId": 13,
+      "item": "Financial statements",
+      "status": "Complete"
+    },
+    {
+      "id": 53,
+      "accountId": 14,
+      "item": "Loss runs received",
+      "status": "Complete"
+    },
+    {
+      "id": 54,
+      "accountId": 14,
+      "item": "KYC / Sanctions check",
+      "status": "Complete"
+    },
+    {
+      "id": 55,
+      "accountId": 14,
+      "item": "Broker agreement",
+      "status": "Complete"
+    },
+    {
+      "id": 56,
+      "accountId": 14,
+      "item": "Financial statements",
+      "status": "Missing"
+    },
+    {
+      "id": 57,
+      "accountId": 15,
+      "item": "Loss runs received",
+      "status": "Complete"
+    },
+    {
+      "id": 58,
+      "accountId": 15,
+      "item": "KYC / Sanctions check",
+      "status": "Complete"
+    },
+    {
+      "id": 59,
+      "accountId": 15,
+      "item": "Broker agreement",
+      "status": "Expired"
+    },
+    {
+      "id": 60,
+      "accountId": 15,
+      "item": "Financial statements",
+      "status": "Pending"
+    },
+    {
+      "id": 61,
+      "accountId": 16,
+      "item": "Loss runs received",
+      "status": "Complete"
+    },
+    {
+      "id": 62,
+      "accountId": 16,
+      "item": "KYC / Sanctions check",
+      "status": "Pending"
+    },
+    {
+      "id": 63,
+      "accountId": 16,
+      "item": "Broker agreement",
+      "status": "Expired"
+    },
+    {
+      "id": 64,
+      "accountId": 16,
+      "item": "Financial statements",
+      "status": "Complete"
+    },
+    {
+      "id": 65,
+      "accountId": 17,
+      "item": "Loss runs received",
+      "status": "Complete"
+    },
+    {
+      "id": 66,
+      "accountId": 17,
+      "item": "KYC / Sanctions check",
+      "status": "Complete"
+    },
+    {
+      "id": 67,
+      "accountId": 17,
+      "item": "Broker agreement",
+      "status": "Expired"
+    },
+    {
+      "id": 68,
+      "accountId": 17,
+      "item": "Financial statements",
+      "status": "Complete"
+    },
+    {
+      "id": 69,
+      "accountId": 18,
+      "item": "Loss runs received",
+      "status": "Complete"
+    },
+    {
+      "id": 70,
+      "accountId": 18,
+      "item": "KYC / Sanctions check",
+      "status": "Complete"
+    },
+    {
+      "id": 71,
+      "accountId": 18,
+      "item": "Broker agreement",
+      "status": "Complete"
+    },
+    {
+      "id": 72,
+      "accountId": 18,
+      "item": "Financial statements",
+      "status": "Complete"
+    },
+    {
+      "id": 73,
+      "accountId": 19,
+      "item": "Loss runs received",
+      "status": "Complete"
+    },
+    {
+      "id": 74,
+      "accountId": 19,
+      "item": "KYC / Sanctions check",
+      "status": "Pending"
+    },
+    {
+      "id": 75,
+      "accountId": 19,
+      "item": "Broker agreement",
+      "status": "Complete"
+    },
+    {
+      "id": 76,
+      "accountId": 19,
+      "item": "Financial statements",
+      "status": "Missing"
+    },
+    {
+      "id": 77,
+      "accountId": 20,
+      "item": "Loss runs received",
+      "status": "Complete"
+    },
+    {
+      "id": 78,
+      "accountId": 20,
+      "item": "KYC / Sanctions check",
+      "status": "Complete"
+    },
+    {
+      "id": 79,
+      "accountId": 20,
+      "item": "Broker agreement",
+      "status": "Complete"
+    },
+    {
+      "id": 80,
+      "accountId": 20,
+      "item": "Financial statements",
+      "status": "Complete"
+    },
+    {
+      "id": 81,
+      "accountId": 21,
+      "item": "Loss runs received",
+      "status": "Complete"
+    },
+    {
+      "id": 82,
+      "accountId": 21,
+      "item": "KYC / Sanctions check",
+      "status": "Complete"
+    },
+    {
+      "id": 83,
+      "accountId": 21,
+      "item": "Broker agreement",
+      "status": "Expired"
+    },
+    {
+      "id": 84,
+      "accountId": 21,
+      "item": "Financial statements",
+      "status": "Missing"
+    },
+    {
+      "id": 85,
+      "accountId": 22,
+      "item": "Loss runs received",
+      "status": "Complete"
+    },
+    {
+      "id": 86,
+      "accountId": 22,
+      "item": "KYC / Sanctions check",
+      "status": "Pending"
+    },
+    {
+      "id": 87,
+      "accountId": 22,
+      "item": "Broker agreement",
+      "status": "Complete"
+    },
+    {
+      "id": 88,
+      "accountId": 22,
+      "item": "Financial statements",
+      "status": "Complete"
+    },
+    {
+      "id": 89,
+      "accountId": 23,
+      "item": "Loss runs received",
+      "status": "Complete"
+    },
+    {
+      "id": 90,
+      "accountId": 23,
+      "item": "KYC / Sanctions check",
+      "status": "Pending"
+    },
+    {
+      "id": 91,
+      "accountId": 23,
+      "item": "Broker agreement",
+      "status": "Complete"
+    },
+    {
+      "id": 92,
+      "accountId": 23,
+      "item": "Financial statements",
+      "status": "Pending"
+    },
+    {
+      "id": 93,
+      "accountId": 24,
+      "item": "Loss runs received",
+      "status": "Complete"
+    },
+    {
+      "id": 94,
+      "accountId": 24,
+      "item": "KYC / Sanctions check",
+      "status": "Pending"
+    },
+    {
+      "id": 95,
+      "accountId": 24,
+      "item": "Broker agreement",
+      "status": "Complete"
+    },
+    {
+      "id": 96,
+      "accountId": 24,
+      "item": "Financial statements",
+      "status": "Missing"
+    }
+  ],
+  "recommendations": [
+    {
+      "id": 1,
+      "accountId": 1,
+      "text": "Offer a multi-year agreement to improve retention."
+    },
+    {
+      "id": 2,
+      "accountId": 1,
+      "text": "Request updated loss runs before the next renewal."
+    },
+    {
+      "id": 3,
+      "accountId": 1,
+      "text": "Bundle cyber coverage to increase wallet share."
+    },
+    {
+      "id": 4,
+      "accountId": 2,
+      "text": "Offer a multi-year agreement to improve retention."
+    },
+    {
+      "id": 5,
+      "accountId": 2,
+      "text": "Request updated loss runs before the next renewal."
+    },
+    {
+      "id": 6,
+      "accountId": 2,
+      "text": "Bundle cyber coverage to increase wallet share."
+    },
+    {
+      "id": 7,
+      "accountId": 3,
+      "text": "Offer a multi-year agreement to improve retention."
+    },
+    {
+      "id": 8,
+      "accountId": 3,
+      "text": "Request updated loss runs before the next renewal."
+    },
+    {
+      "id": 9,
+      "accountId": 3,
+      "text": "Bundle cyber coverage to increase wallet share."
+    },
+    {
+      "id": 10,
+      "accountId": 4,
+      "text": "Offer a multi-year agreement to improve retention."
+    },
+    {
+      "id": 11,
+      "accountId": 4,
+      "text": "Request updated loss runs before the next renewal."
+    },
+    {
+      "id": 12,
+      "accountId": 4,
+      "text": "Bundle cyber coverage to increase wallet share."
+    },
+    {
+      "id": 13,
+      "accountId": 5,
+      "text": "Offer a multi-year agreement to improve retention."
+    },
+    {
+      "id": 14,
+      "accountId": 5,
+      "text": "Request updated loss runs before the next renewal."
+    },
+    {
+      "id": 15,
+      "accountId": 5,
+      "text": "Bundle cyber coverage to increase wallet share."
+    },
+    {
+      "id": 16,
+      "accountId": 6,
+      "text": "Offer a multi-year agreement to improve retention."
+    },
+    {
+      "id": 17,
+      "accountId": 6,
+      "text": "Request updated loss runs before the next renewal."
+    },
+    {
+      "id": 18,
+      "accountId": 6,
+      "text": "Bundle cyber coverage to increase wallet share."
+    },
+    {
+      "id": 19,
+      "accountId": 7,
+      "text": "Offer a multi-year agreement to improve retention."
+    },
+    {
+      "id": 20,
+      "accountId": 7,
+      "text": "Request updated loss runs before the next renewal."
+    },
+    {
+      "id": 21,
+      "accountId": 7,
+      "text": "Bundle cyber coverage to increase wallet share."
+    },
+    {
+      "id": 22,
+      "accountId": 8,
+      "text": "Offer a multi-year agreement to improve retention."
+    },
+    {
+      "id": 23,
+      "accountId": 8,
+      "text": "Request updated loss runs before the next renewal."
+    },
+    {
+      "id": 24,
+      "accountId": 8,
+      "text": "Bundle cyber coverage to increase wallet share."
+    },
+    {
+      "id": 25,
+      "accountId": 9,
+      "text": "Offer a multi-year agreement to improve retention."
+    },
+    {
+      "id": 26,
+      "accountId": 9,
+      "text": "Request updated loss runs before the next renewal."
+    },
+    {
+      "id": 27,
+      "accountId": 9,
+      "text": "Bundle cyber coverage to increase wallet share."
+    },
+    {
+      "id": 28,
+      "accountId": 10,
+      "text": "Offer a multi-year agreement to improve retention."
+    },
+    {
+      "id": 29,
+      "accountId": 10,
+      "text": "Request updated loss runs before the next renewal."
+    },
+    {
+      "id": 30,
+      "accountId": 10,
+      "text": "Bundle cyber coverage to increase wallet share."
+    },
+    {
+      "id": 31,
+      "accountId": 11,
+      "text": "Offer a multi-year agreement to improve retention."
+    },
+    {
+      "id": 32,
+      "accountId": 11,
+      "text": "Request updated loss runs before the next renewal."
+    },
+    {
+      "id": 33,
+      "accountId": 11,
+      "text": "Bundle cyber coverage to increase wallet share."
+    },
+    {
+      "id": 34,
+      "accountId": 12,
+      "text": "Offer a multi-year agreement to improve retention."
+    },
+    {
+      "id": 35,
+      "accountId": 12,
+      "text": "Request updated loss runs before the next renewal."
+    },
+    {
+      "id": 36,
+      "accountId": 12,
+      "text": "Bundle cyber coverage to increase wallet share."
+    },
+    {
+      "id": 37,
+      "accountId": 13,
+      "text": "Offer a multi-year agreement to improve retention."
+    },
+    {
+      "id": 38,
+      "accountId": 13,
+      "text": "Request updated loss runs before the next renewal."
+    },
+    {
+      "id": 39,
+      "accountId": 13,
+      "text": "Bundle cyber coverage to increase wallet share."
+    },
+    {
+      "id": 40,
+      "accountId": 14,
+      "text": "Offer a multi-year agreement to improve retention."
+    },
+    {
+      "id": 41,
+      "accountId": 14,
+      "text": "Request updated loss runs before the next renewal."
+    },
+    {
+      "id": 42,
+      "accountId": 14,
+      "text": "Bundle cyber coverage to increase wallet share."
+    },
+    {
+      "id": 43,
+      "accountId": 15,
+      "text": "Offer a multi-year agreement to improve retention."
+    },
+    {
+      "id": 44,
+      "accountId": 15,
+      "text": "Request updated loss runs before the next renewal."
+    },
+    {
+      "id": 45,
+      "accountId": 15,
+      "text": "Bundle cyber coverage to increase wallet share."
+    },
+    {
+      "id": 46,
+      "accountId": 16,
+      "text": "Offer a multi-year agreement to improve retention."
+    },
+    {
+      "id": 47,
+      "accountId": 16,
+      "text": "Request updated loss runs before the next renewal."
+    },
+    {
+      "id": 48,
+      "accountId": 16,
+      "text": "Bundle cyber coverage to increase wallet share."
+    },
+    {
+      "id": 49,
+      "accountId": 17,
+      "text": "Offer a multi-year agreement to improve retention."
+    },
+    {
+      "id": 50,
+      "accountId": 17,
+      "text": "Request updated loss runs before the next renewal."
+    },
+    {
+      "id": 51,
+      "accountId": 17,
+      "text": "Bundle cyber coverage to increase wallet share."
+    },
+    {
+      "id": 52,
+      "accountId": 18,
+      "text": "Offer a multi-year agreement to improve retention."
+    },
+    {
+      "id": 53,
+      "accountId": 18,
+      "text": "Request updated loss runs before the next renewal."
+    },
+    {
+      "id": 54,
+      "accountId": 18,
+      "text": "Bundle cyber coverage to increase wallet share."
+    },
+    {
+      "id": 55,
+      "accountId": 19,
+      "text": "Offer a multi-year agreement to improve retention."
+    },
+    {
+      "id": 56,
+      "accountId": 19,
+      "text": "Request updated loss runs before the next renewal."
+    },
+    {
+      "id": 57,
+      "accountId": 19,
+      "text": "Bundle cyber coverage to increase wallet share."
+    },
+    {
+      "id": 58,
+      "accountId": 20,
+      "text": "Offer a multi-year agreement to improve retention."
+    },
+    {
+      "id": 59,
+      "accountId": 20,
+      "text": "Request updated loss runs before the next renewal."
+    },
+    {
+      "id": 60,
+      "accountId": 20,
+      "text": "Bundle cyber coverage to increase wallet share."
+    },
+    {
+      "id": 61,
+      "accountId": 21,
+      "text": "Offer a multi-year agreement to improve retention."
+    },
+    {
+      "id": 62,
+      "accountId": 21,
+      "text": "Request updated loss runs before the next renewal."
+    },
+    {
+      "id": 63,
+      "accountId": 21,
+      "text": "Bundle cyber coverage to increase wallet share."
+    },
+    {
+      "id": 64,
+      "accountId": 22,
+      "text": "Offer a multi-year agreement to improve retention."
+    },
+    {
+      "id": 65,
+      "accountId": 22,
+      "text": "Request updated loss runs before the next renewal."
+    },
+    {
+      "id": 66,
+      "accountId": 22,
+      "text": "Bundle cyber coverage to increase wallet share."
+    },
+    {
+      "id": 67,
+      "accountId": 23,
+      "text": "Offer a multi-year agreement to improve retention."
+    },
+    {
+      "id": 68,
+      "accountId": 23,
+      "text": "Request updated loss runs before the next renewal."
+    },
+    {
+      "id": 69,
+      "accountId": 23,
+      "text": "Bundle cyber coverage to increase wallet share."
+    },
+    {
+      "id": 70,
+      "accountId": 24,
+      "text": "Offer a multi-year agreement to improve retention."
+    },
+    {
+      "id": 71,
+      "accountId": 24,
+      "text": "Request updated loss runs before the next renewal."
+    },
+    {
+      "id": 72,
+      "accountId": 24,
+      "text": "Bundle cyber coverage to increase wallet share."
+    }
+  ],
+  "messages": [
+    {
+      "id": 1,
+      "accountId": 1,
+      "author": "Olivia Carter",
+      "body": "Sent the renewal proposal to the broker, awaiting feedback.",
+      "sentAt": "2026-11-10T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v1.pdf"
+      ]
+    },
+    {
+      "id": 2,
+      "accountId": 1,
+      "author": "Gallagher team",
+      "body": "Thanks! We need a revised premium for the property schedule.",
+      "sentAt": "2026-11-13T10:00:00Z",
+      "attachments": []
+    },
+    {
+      "id": 3,
+      "accountId": 1,
+      "author": "Olivia Carter",
+      "body": "Revised terms attached. Please confirm by Friday.",
+      "sentAt": "2026-11-16T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v3.pdf"
+      ]
+    },
+    {
+      "id": 4,
+      "accountId": 2,
+      "author": "Olivia Carter",
+      "body": "Sent the renewal proposal to the broker, awaiting feedback.",
+      "sentAt": "2026-11-10T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v1.pdf"
+      ]
+    },
+    {
+      "id": 5,
+      "accountId": 2,
+      "author": "WTW team",
+      "body": "Thanks! We need a revised premium for the property schedule.",
+      "sentAt": "2026-11-13T10:00:00Z",
+      "attachments": []
+    },
+    {
+      "id": 6,
+      "accountId": 2,
+      "author": "Olivia Carter",
+      "body": "Revised terms attached. Please confirm by Friday.",
+      "sentAt": "2026-11-16T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v3.pdf"
+      ]
+    },
+    {
+      "id": 7,
+      "accountId": 3,
+      "author": "Olivia Carter",
+      "body": "Sent the renewal proposal to the broker, awaiting feedback.",
+      "sentAt": "2026-11-10T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v1.pdf"
+      ]
+    },
+    {
+      "id": 8,
+      "accountId": 3,
+      "author": "WTW team",
+      "body": "Thanks! We need a revised premium for the property schedule.",
+      "sentAt": "2026-11-13T10:00:00Z",
+      "attachments": []
+    },
+    {
+      "id": 9,
+      "accountId": 3,
+      "author": "Olivia Carter",
+      "body": "Revised terms attached. Please confirm by Friday.",
+      "sentAt": "2026-11-16T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v3.pdf"
+      ]
+    },
+    {
+      "id": 10,
+      "accountId": 4,
+      "author": "Olivia Carter",
+      "body": "Sent the renewal proposal to the broker, awaiting feedback.",
+      "sentAt": "2026-11-10T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v1.pdf"
+      ]
+    },
+    {
+      "id": 11,
+      "accountId": 4,
+      "author": "Aon team",
+      "body": "Thanks! We need a revised premium for the property schedule.",
+      "sentAt": "2026-11-13T10:00:00Z",
+      "attachments": []
+    },
+    {
+      "id": 12,
+      "accountId": 4,
+      "author": "Olivia Carter",
+      "body": "Revised terms attached. Please confirm by Friday.",
+      "sentAt": "2026-11-16T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v3.pdf"
+      ]
+    },
+    {
+      "id": 13,
+      "accountId": 5,
+      "author": "Olivia Carter",
+      "body": "Sent the renewal proposal to the broker, awaiting feedback.",
+      "sentAt": "2026-11-10T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v1.pdf"
+      ]
+    },
+    {
+      "id": 14,
+      "accountId": 5,
+      "author": "Marsh team",
+      "body": "Thanks! We need a revised premium for the property schedule.",
+      "sentAt": "2026-11-13T10:00:00Z",
+      "attachments": []
+    },
+    {
+      "id": 15,
+      "accountId": 5,
+      "author": "Olivia Carter",
+      "body": "Revised terms attached. Please confirm by Friday.",
+      "sentAt": "2026-11-16T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v3.pdf"
+      ]
+    },
+    {
+      "id": 16,
+      "accountId": 6,
+      "author": "Olivia Carter",
+      "body": "Sent the renewal proposal to the broker, awaiting feedback.",
+      "sentAt": "2026-11-10T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v1.pdf"
+      ]
+    },
+    {
+      "id": 17,
+      "accountId": 6,
+      "author": "Gallagher team",
+      "body": "Thanks! We need a revised premium for the property schedule.",
+      "sentAt": "2026-11-13T10:00:00Z",
+      "attachments": []
+    },
+    {
+      "id": 18,
+      "accountId": 6,
+      "author": "Olivia Carter",
+      "body": "Revised terms attached. Please confirm by Friday.",
+      "sentAt": "2026-11-16T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v3.pdf"
+      ]
+    },
+    {
+      "id": 19,
+      "accountId": 7,
+      "author": "Olivia Carter",
+      "body": "Sent the renewal proposal to the broker, awaiting feedback.",
+      "sentAt": "2026-11-10T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v1.pdf"
+      ]
+    },
+    {
+      "id": 20,
+      "accountId": 7,
+      "author": "WTW team",
+      "body": "Thanks! We need a revised premium for the property schedule.",
+      "sentAt": "2026-11-13T10:00:00Z",
+      "attachments": []
+    },
+    {
+      "id": 21,
+      "accountId": 7,
+      "author": "Olivia Carter",
+      "body": "Revised terms attached. Please confirm by Friday.",
+      "sentAt": "2026-11-16T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v3.pdf"
+      ]
+    },
+    {
+      "id": 22,
+      "accountId": 8,
+      "author": "Olivia Carter",
+      "body": "Sent the renewal proposal to the broker, awaiting feedback.",
+      "sentAt": "2026-11-10T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v1.pdf"
+      ]
+    },
+    {
+      "id": 23,
+      "accountId": 8,
+      "author": "Aon team",
+      "body": "Thanks! We need a revised premium for the property schedule.",
+      "sentAt": "2026-11-13T10:00:00Z",
+      "attachments": []
+    },
+    {
+      "id": 24,
+      "accountId": 8,
+      "author": "Olivia Carter",
+      "body": "Revised terms attached. Please confirm by Friday.",
+      "sentAt": "2026-11-16T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v3.pdf"
+      ]
+    },
+    {
+      "id": 25,
+      "accountId": 9,
+      "author": "Olivia Carter",
+      "body": "Sent the renewal proposal to the broker, awaiting feedback.",
+      "sentAt": "2026-11-10T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v1.pdf"
+      ]
+    },
+    {
+      "id": 26,
+      "accountId": 9,
+      "author": "Gallagher team",
+      "body": "Thanks! We need a revised premium for the property schedule.",
+      "sentAt": "2026-11-13T10:00:00Z",
+      "attachments": []
+    },
+    {
+      "id": 27,
+      "accountId": 9,
+      "author": "Olivia Carter",
+      "body": "Revised terms attached. Please confirm by Friday.",
+      "sentAt": "2026-11-16T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v3.pdf"
+      ]
+    },
+    {
+      "id": 28,
+      "accountId": 10,
+      "author": "Olivia Carter",
+      "body": "Sent the renewal proposal to the broker, awaiting feedback.",
+      "sentAt": "2026-11-10T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v1.pdf"
+      ]
+    },
+    {
+      "id": 29,
+      "accountId": 10,
+      "author": "WTW team",
+      "body": "Thanks! We need a revised premium for the property schedule.",
+      "sentAt": "2026-11-13T10:00:00Z",
+      "attachments": []
+    },
+    {
+      "id": 30,
+      "accountId": 10,
+      "author": "Olivia Carter",
+      "body": "Revised terms attached. Please confirm by Friday.",
+      "sentAt": "2026-11-16T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v3.pdf"
+      ]
+    },
+    {
+      "id": 31,
+      "accountId": 11,
+      "author": "Olivia Carter",
+      "body": "Sent the renewal proposal to the broker, awaiting feedback.",
+      "sentAt": "2026-11-10T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v1.pdf"
+      ]
+    },
+    {
+      "id": 32,
+      "accountId": 11,
+      "author": "WTW team",
+      "body": "Thanks! We need a revised premium for the property schedule.",
+      "sentAt": "2026-11-13T10:00:00Z",
+      "attachments": []
+    },
+    {
+      "id": 33,
+      "accountId": 11,
+      "author": "Olivia Carter",
+      "body": "Revised terms attached. Please confirm by Friday.",
+      "sentAt": "2026-11-16T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v3.pdf"
+      ]
+    },
+    {
+      "id": 34,
+      "accountId": 12,
+      "author": "Olivia Carter",
+      "body": "Sent the renewal proposal to the broker, awaiting feedback.",
+      "sentAt": "2026-11-10T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v1.pdf"
+      ]
+    },
+    {
+      "id": 35,
+      "accountId": 12,
+      "author": "Marsh team",
+      "body": "Thanks! We need a revised premium for the property schedule.",
+      "sentAt": "2026-11-13T10:00:00Z",
+      "attachments": []
+    },
+    {
+      "id": 36,
+      "accountId": 12,
+      "author": "Olivia Carter",
+      "body": "Revised terms attached. Please confirm by Friday.",
+      "sentAt": "2026-11-16T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v3.pdf"
+      ]
+    },
+    {
+      "id": 37,
+      "accountId": 13,
+      "author": "Olivia Carter",
+      "body": "Sent the renewal proposal to the broker, awaiting feedback.",
+      "sentAt": "2026-11-10T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v1.pdf"
+      ]
+    },
+    {
+      "id": 38,
+      "accountId": 13,
+      "author": "Marsh team",
+      "body": "Thanks! We need a revised premium for the property schedule.",
+      "sentAt": "2026-11-13T10:00:00Z",
+      "attachments": []
+    },
+    {
+      "id": 39,
+      "accountId": 13,
+      "author": "Olivia Carter",
+      "body": "Revised terms attached. Please confirm by Friday.",
+      "sentAt": "2026-11-16T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v3.pdf"
+      ]
+    },
+    {
+      "id": 40,
+      "accountId": 14,
+      "author": "Olivia Carter",
+      "body": "Sent the renewal proposal to the broker, awaiting feedback.",
+      "sentAt": "2026-11-10T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v1.pdf"
+      ]
+    },
+    {
+      "id": 41,
+      "accountId": 14,
+      "author": "Aon team",
+      "body": "Thanks! We need a revised premium for the property schedule.",
+      "sentAt": "2026-11-13T10:00:00Z",
+      "attachments": []
+    },
+    {
+      "id": 42,
+      "accountId": 14,
+      "author": "Olivia Carter",
+      "body": "Revised terms attached. Please confirm by Friday.",
+      "sentAt": "2026-11-16T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v3.pdf"
+      ]
+    },
+    {
+      "id": 43,
+      "accountId": 15,
+      "author": "Olivia Carter",
+      "body": "Sent the renewal proposal to the broker, awaiting feedback.",
+      "sentAt": "2026-11-10T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v1.pdf"
+      ]
+    },
+    {
+      "id": 44,
+      "accountId": 15,
+      "author": "WTW team",
+      "body": "Thanks! We need a revised premium for the property schedule.",
+      "sentAt": "2026-11-13T10:00:00Z",
+      "attachments": []
+    },
+    {
+      "id": 45,
+      "accountId": 15,
+      "author": "Olivia Carter",
+      "body": "Revised terms attached. Please confirm by Friday.",
+      "sentAt": "2026-11-16T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v3.pdf"
+      ]
+    },
+    {
+      "id": 46,
+      "accountId": 16,
+      "author": "Olivia Carter",
+      "body": "Sent the renewal proposal to the broker, awaiting feedback.",
+      "sentAt": "2026-11-10T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v1.pdf"
+      ]
+    },
+    {
+      "id": 47,
+      "accountId": 16,
+      "author": "Aon team",
+      "body": "Thanks! We need a revised premium for the property schedule.",
+      "sentAt": "2026-11-13T10:00:00Z",
+      "attachments": []
+    },
+    {
+      "id": 48,
+      "accountId": 16,
+      "author": "Olivia Carter",
+      "body": "Revised terms attached. Please confirm by Friday.",
+      "sentAt": "2026-11-16T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v3.pdf"
+      ]
+    },
+    {
+      "id": 49,
+      "accountId": 17,
+      "author": "Olivia Carter",
+      "body": "Sent the renewal proposal to the broker, awaiting feedback.",
+      "sentAt": "2026-11-10T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v1.pdf"
+      ]
+    },
+    {
+      "id": 50,
+      "accountId": 17,
+      "author": "WTW team",
+      "body": "Thanks! We need a revised premium for the property schedule.",
+      "sentAt": "2026-11-13T10:00:00Z",
+      "attachments": []
+    },
+    {
+      "id": 51,
+      "accountId": 17,
+      "author": "Olivia Carter",
+      "body": "Revised terms attached. Please confirm by Friday.",
+      "sentAt": "2026-11-16T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v3.pdf"
+      ]
+    },
+    {
+      "id": 52,
+      "accountId": 18,
+      "author": "Olivia Carter",
+      "body": "Sent the renewal proposal to the broker, awaiting feedback.",
+      "sentAt": "2026-11-10T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v1.pdf"
+      ]
+    },
+    {
+      "id": 53,
+      "accountId": 18,
+      "author": "WTW team",
+      "body": "Thanks! We need a revised premium for the property schedule.",
+      "sentAt": "2026-11-13T10:00:00Z",
+      "attachments": []
+    },
+    {
+      "id": 54,
+      "accountId": 18,
+      "author": "Olivia Carter",
+      "body": "Revised terms attached. Please confirm by Friday.",
+      "sentAt": "2026-11-16T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v3.pdf"
+      ]
+    },
+    {
+      "id": 55,
+      "accountId": 19,
+      "author": "Olivia Carter",
+      "body": "Sent the renewal proposal to the broker, awaiting feedback.",
+      "sentAt": "2026-11-10T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v1.pdf"
+      ]
+    },
+    {
+      "id": 56,
+      "accountId": 19,
+      "author": "Gallagher team",
+      "body": "Thanks! We need a revised premium for the property schedule.",
+      "sentAt": "2026-11-13T10:00:00Z",
+      "attachments": []
+    },
+    {
+      "id": 57,
+      "accountId": 19,
+      "author": "Olivia Carter",
+      "body": "Revised terms attached. Please confirm by Friday.",
+      "sentAt": "2026-11-16T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v3.pdf"
+      ]
+    },
+    {
+      "id": 58,
+      "accountId": 20,
+      "author": "Olivia Carter",
+      "body": "Sent the renewal proposal to the broker, awaiting feedback.",
+      "sentAt": "2026-11-10T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v1.pdf"
+      ]
+    },
+    {
+      "id": 59,
+      "accountId": 20,
+      "author": "Gallagher team",
+      "body": "Thanks! We need a revised premium for the property schedule.",
+      "sentAt": "2026-11-13T10:00:00Z",
+      "attachments": []
+    },
+    {
+      "id": 60,
+      "accountId": 20,
+      "author": "Olivia Carter",
+      "body": "Revised terms attached. Please confirm by Friday.",
+      "sentAt": "2026-11-16T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v3.pdf"
+      ]
+    },
+    {
+      "id": 61,
+      "accountId": 21,
+      "author": "Olivia Carter",
+      "body": "Sent the renewal proposal to the broker, awaiting feedback.",
+      "sentAt": "2026-11-10T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v1.pdf"
+      ]
+    },
+    {
+      "id": 62,
+      "accountId": 21,
+      "author": "Gallagher team",
+      "body": "Thanks! We need a revised premium for the property schedule.",
+      "sentAt": "2026-11-13T10:00:00Z",
+      "attachments": []
+    },
+    {
+      "id": 63,
+      "accountId": 21,
+      "author": "Olivia Carter",
+      "body": "Revised terms attached. Please confirm by Friday.",
+      "sentAt": "2026-11-16T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v3.pdf"
+      ]
+    },
+    {
+      "id": 64,
+      "accountId": 22,
+      "author": "Olivia Carter",
+      "body": "Sent the renewal proposal to the broker, awaiting feedback.",
+      "sentAt": "2026-11-10T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v1.pdf"
+      ]
+    },
+    {
+      "id": 65,
+      "accountId": 22,
+      "author": "Marsh team",
+      "body": "Thanks! We need a revised premium for the property schedule.",
+      "sentAt": "2026-11-13T10:00:00Z",
+      "attachments": []
+    },
+    {
+      "id": 66,
+      "accountId": 22,
+      "author": "Olivia Carter",
+      "body": "Revised terms attached. Please confirm by Friday.",
+      "sentAt": "2026-11-16T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v3.pdf"
+      ]
+    },
+    {
+      "id": 67,
+      "accountId": 23,
+      "author": "Olivia Carter",
+      "body": "Sent the renewal proposal to the broker, awaiting feedback.",
+      "sentAt": "2026-11-10T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v1.pdf"
+      ]
+    },
+    {
+      "id": 68,
+      "accountId": 23,
+      "author": "WTW team",
+      "body": "Thanks! We need a revised premium for the property schedule.",
+      "sentAt": "2026-11-13T10:00:00Z",
+      "attachments": []
+    },
+    {
+      "id": 69,
+      "accountId": 23,
+      "author": "Olivia Carter",
+      "body": "Revised terms attached. Please confirm by Friday.",
+      "sentAt": "2026-11-16T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v3.pdf"
+      ]
+    },
+    {
+      "id": 70,
+      "accountId": 24,
+      "author": "Olivia Carter",
+      "body": "Sent the renewal proposal to the broker, awaiting feedback.",
+      "sentAt": "2026-11-10T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v1.pdf"
+      ]
+    },
+    {
+      "id": 71,
+      "accountId": 24,
+      "author": "Aon team",
+      "body": "Thanks! We need a revised premium for the property schedule.",
+      "sentAt": "2026-11-13T10:00:00Z",
+      "attachments": []
+    },
+    {
+      "id": 72,
+      "accountId": 24,
+      "author": "Olivia Carter",
+      "body": "Revised terms attached. Please confirm by Friday.",
+      "sentAt": "2026-11-16T10:00:00Z",
+      "attachments": [
+        "renewal-terms-v3.pdf"
+      ]
+    }
+  ]
+}
