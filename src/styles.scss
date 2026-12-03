@@ -39,6 +39,9 @@ body {
 
 h1, h2, h3 { margin: 0; font-weight: 600; }
 
+select option { background-color: var(--uw-card); color: var(--uw-text); }
+select option:checked { background-color: var(--uw-blue); color: #fff; }
+
 :focus-visible { outline: 2px solid var(--uw-blue); outline-offset: 2px; }
 
 // Shared layout primitives used by feature pages.
