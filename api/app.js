@@ -17,8 +17,8 @@ app.use(jsonServer.bodyParser);
 
 app.use((_req, _res, next) => (delay > 0 ? setTimeout(next, delay) : next()));
 
-// GET /policies/check-unique?policyNo=...&excludeId=...
-app.get('/policies/check-unique', (req, res) => {
+// GET /policies/checkunique?policyNo=...&excludeId=... (also served at /policies/check-unique)
+app.get(['/policies/checkunique', '/policies/check-unique'], (req, res) => {
   const policyNo = String(req.query.policyNo ?? '').trim().toLowerCase();
   const excludeId = req.query.excludeId ? Number(req.query.excludeId) : null;
   const taken = router.db

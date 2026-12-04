@@ -28,7 +28,7 @@ npm start
 
 ## Mock API
 
-`api/app.js` (Express + json-server, in-memory, 250 ms artificial latency). Supports `_page/_limit` pagination with `X-Total-Count`, filters, sorting, `q` search, and `GET /policies/check-unique`. Sending `x-force-error: 1` on a write makes it fail with 500 (handy to see optimistic rollback). In production it runs as a Vercel serverless function under `/api`, so **writes are not persisted** across cold starts.
+`api/app.js` (Express + json-server, in-memory, 250 ms artificial latency). Supports `_page/_limit` pagination with `X-Total-Count`, filters, sorting, `q` search, and `GET /policies/checkunique?policyNo=...` (alias: `/policies/check-unique`). `npx json-server ./seed.json --port 3001` also works for plain CRUD, but without the latency, check-unique and error simulation. Sending `x-force-error: 1` on a write makes it fail with 500 (handy to see optimistic rollback). In production it runs as a Vercel serverless function under `/api`, so **writes are not persisted** across cold starts.
 
 ## Architecture
 
